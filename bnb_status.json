@@ -1,5 +1,5 @@
 {
-  "cash_eur": 115.81005536256782,
+  "cash_eur": 110.81005536256782,
   "initial_eur": 160.0,
   "positions": {
     "0xc9882def23bc42d53895b8361d0b1edc7570bc6a": {
@@ -25,7 +25,7 @@
       "qty": 490.714664680165,
       "entry_usd": 0.011130836090989924,
       "peak_usd": 0.011130836090989924,
-      "last_usd": 0.0110975434606081,
+      "last_usd": 0.0108963719032812,
       "cost_eur": 5.0,
       "opened": "2026-11-30T08:19:04+00:00"
     },
@@ -33,22 +33,22 @@
       "token": "AKE",
       "qty": 6281.849607688114,
       "entry_usd": 0.0008694994056074168,
-      "peak_usd": 0.0008694994056074168,
-      "last_usd": 0.00086689870947898,
+      "peak_usd": 0.000875658394585022,
+      "last_usd": 0.000875658394585022,
       "cost_eur": 5.0,
       "opened": "2026-11-30T08:19:04+00:00"
+    },
+    "0x7ec43cf65f1663f820427c62a5780b8f2e25593a": {
+      "token": "LAB",
+      "qty": 159.3864537788695,
+      "entry_usd": 0.03407227447029105,
+      "peak_usd": 0.03407227447029105,
+      "last_usd": 0.0339703633801506,
+      "cost_eur": 5.0,
+      "opened": "2026-11-30T22:31:43+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-13T04:00:19+00:00",
-      "side": "SELL",
-      "token": "ARIA",
-      "address": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
-      "eur": 5.3266,
-      "pnl_eur": 0.3266,
-      "reason": "trailing stop"
-    },
     {
       "time": "2026-11-13T04:00:19+00:00",
       "side": "BUY",
@@ -2591,39 +2591,17 @@
       "address": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
       "eur": 5.0,
       "reason": "MASTER odobrio, osnovni filtri prošli"
+    },
+    {
+      "time": "2026-11-30T22:31:43+00:00",
+      "side": "BUY",
+      "token": "LAB",
+      "address": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
+      "eur": 5.0,
+      "reason": "MASTER odobrio, osnovni filtri prošli"
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-23T07:51:33+00:00",
-      "token": "Q",
-      "decision": "SKIP",
-      "reason": "Rizična ili nepoznata provjera: is_mintable"
-    },
-    {
-      "time": "2026-11-23T09:33:20+00:00",
-      "token": "XPIN",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T09:33:20+00:00",
-      "token": "FIST",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T09:33:20+00:00",
-      "token": "AIA",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T09:33:20+00:00",
-      "token": "ON",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
     {
       "time": "2026-11-23T09:33:20+00:00",
       "token": "EVAA",
@@ -3493,13 +3471,43 @@
       "token": "AKE",
       "decision": "BUY",
       "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
+    },
+    {
+      "time": "2026-11-30T22:31:42+00:00",
+      "token": "FIST",
+      "decision": "WAIT",
+      "reason": "Nema nove cijene; izlaz nije simuliran"
+    },
+    {
+      "time": "2026-11-30T22:31:42+00:00",
+      "token": "AIA",
+      "decision": "WAIT",
+      "reason": "Nema nove cijene; izlaz nije simuliran"
+    },
+    {
+      "time": "2026-11-30T22:31:42+00:00",
+      "token": "SPACE",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
+    },
+    {
+      "time": "2026-11-30T22:31:43+00:00",
+      "token": "LAB",
+      "decision": "BUY",
+      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
+    },
+    {
+      "time": "2026-11-30T22:31:43+00:00",
+      "token": "CNPY",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
     }
   ],
-  "last_success": "2026-11-30T08:19:04+00:00",
-  "last_attempt": "2026-11-30T08:19:02+00:00",
-  "screened_count": 42,
-  "eligible_count": 2,
-  "estimated_eur": 135.98,
+  "last_success": "2026-11-30T22:31:43+00:00",
+  "last_attempt": "2026-11-30T22:31:40+00:00",
+  "screened_count": 46,
+  "eligible_count": 3,
+  "estimated_eur": 136.02,
   "market_source": "GeckoTerminal BSC PancakeSwap pools",
   "security_source": "GoPlus (reject on missing/uncertain)",
   "bot_names": [
