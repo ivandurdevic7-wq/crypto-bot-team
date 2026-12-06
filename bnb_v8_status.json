@@ -6,8 +6,8 @@
       "token": "IDOL",
       "qty": 259.58384517627,
       "entry_usd": 0.02074204,
-      "peak_usd": 0.0235447346899529,
-      "last_usd": 0.0235447346899529,
+      "peak_usd": 0.0247600516606236,
+      "last_usd": 0.0247600516606236,
       "cost_eur": 5.0,
       "opened": "2026-12-05T09:45:47+00:00"
     },
@@ -16,7 +16,7 @@
       "qty": 10.35131877795076,
       "entry_usd": 0.5201558,
       "peak_usd": 0.5201558,
-      "last_usd": 0.5186,
+      "last_usd": 0.516466640521672,
       "cost_eur": 5.0,
       "opened": "2026-12-05T18:56:44+00:00"
     }
@@ -6015,18 +6015,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-11-20T23:25:52+00:00",
-      "token": "EVAA",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_mintable"
-    },
-    {
-      "time": "2026-11-20T23:25:52+00:00",
-      "token": "BLESS",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_honeypot"
-    },
-    {
       "time": "2026-11-21T00:26:14+00:00",
       "token": "PIEVERSE",
       "decision": "SKIP",
@@ -7093,6 +7081,18 @@
       "token": "JCT",
       "decision": "SKIP",
       "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-06T01:13:21+00:00",
+      "token": "JCT",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-06T01:13:22+00:00",
+      "token": "CELL",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
     }
   ],
   "daily": {
@@ -7218,36 +7218,39 @@
     },
     "2026-12-05": {
       "start_eur": 134.3782
+    },
+    "2026-12-06": {
+      "start_eur": 135.2785
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-05T18:56:38+00:00",
+  "last_attempt": "2026-12-06T01:13:17+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "PIEVERSE",
-      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "token": "JCT",
+      "address": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
       "votes": {
-        "Trend": true,
+        "Trend": false,
         "Momentum": true,
         "Dip recovery": false,
-        "Breakout": false,
+        "Breakout": true,
         "Volume": true,
         "Liquidity": false,
         "New pools": false,
-        "DEX cross-check": false,
+        "DEX cross-check": true,
         "Risk guard": false,
         "Portfolio": true
       },
-      "score": 4,
-      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
+      "score": 5,
+      "dex_url": "https://dexscreener.com/bsc/0xab2002069dccd69083683468a6ca25f801cca138"
     },
     {
-      "token": "RIVER",
-      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "token": "CELL",
+      "address": "0xd98438889ae7364c7e2a3540547fad042fb24642",
       "votes": {
-        "Trend": false,
+        "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
@@ -7258,31 +7261,13 @@
         "Risk guard": true,
         "Portfolio": true
       },
-      "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
-    },
-    {
-      "token": "JCT",
-      "address": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
-      "votes": {
-        "Trend": false,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": false,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": false,
-        "Portfolio": true
-      },
-      "score": 4,
-      "dex_url": "https://dexscreener.com/bsc/0xab2002069dccd69083683468a6ca25f801cca138"
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0xa2c1e0237bf4b58bc9808a579715df57522f41b2"
     }
   ],
-  "screened_count": 32,
-  "candidate_count": 5,
-  "estimated_eur": 135.01,
+  "screened_count": 37,
+  "candidate_count": 2,
+  "estimated_eur": 135.28,
   "roles": [
     "Trend",
     "Momentum",
@@ -7296,5 +7281,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-05T18:56:44+00:00"
+  "last_success": "2026-12-06T01:13:22+00:00"
 }
