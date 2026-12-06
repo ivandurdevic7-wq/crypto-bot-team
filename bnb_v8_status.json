@@ -1,48 +1,18 @@
 {
-  "cash_eur": 129.9008185438854,
+  "cash_eur": 129.70653463343803,
   "initial_eur": 160.0,
   "positions": {
     "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
       "token": "RIVER",
-      "qty": 10.35131877795076,
-      "entry_usd": 0.5201558,
-      "peak_usd": 0.5201558,
-      "last_usd": 0.517740270526144,
+      "qty": 10.613273859717804,
+      "entry_usd": 0.5073173999999999,
+      "peak_usd": 0.5073173999999999,
+      "last_usd": 0.5058,
       "cost_eur": 5.0,
-      "opened": "2026-12-05T18:56:44+00:00"
+      "opened": "2026-12-06T18:13:27+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-08T14:19:27+00:00",
-      "side": "BUY",
-      "token": "KOMA",
-      "address": "0xd5eaaac47bd1993d661bc087e15dfb079a7f3c19",
-      "eur": 5.0,
-      "reason": "MASTER: Gecko + DEX + GoPlus verified",
-      "votes": {
-        "Trend": true,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      }
-    },
-    {
-      "time": "2026-11-08T15:14:15+00:00",
-      "side": "SELL",
-      "token": "TA",
-      "address": "0x539ae81a166e5e80aed211731563e549c411b140",
-      "eur": 4.924,
-      "pnl_eur": -0.076,
-      "reason": "TRAIL",
-      "price_source": "GeckoTerminal"
-    },
     {
       "time": "2026-11-08T15:14:16+00:00",
       "side": "BUY",
@@ -5992,27 +5962,39 @@
       "pnl_eur": 0.5226,
       "reason": "TRAIL",
       "price_source": "GeckoTerminal"
+    },
+    {
+      "time": "2026-12-06T18:13:26+00:00",
+      "side": "SELL",
+      "token": "RIVER",
+      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "eur": 4.8057,
+      "pnl_eur": -0.1943,
+      "reason": "STOP",
+      "price_source": "GeckoTerminal"
+    },
+    {
+      "time": "2026-12-06T18:13:27+00:00",
+      "side": "BUY",
+      "token": "RIVER",
+      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "eur": 5.0,
+      "reason": "MASTER: Gecko + DEX + GoPlus verified",
+      "votes": {
+        "Trend": false,
+        "Momentum": true,
+        "Dip recovery": true,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      }
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-21T01:52:39+00:00",
-      "token": "BLESS",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_honeypot"
-    },
-    {
-      "time": "2026-11-21T01:52:39+00:00",
-      "token": "DEBIT",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-11-21T03:27:17+00:00",
-      "token": "BLESS",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_honeypot"
-    },
     {
       "time": "2026-11-21T04:34:38+00:00",
       "token": "JAGENT",
@@ -7074,6 +7056,24 @@
       "token": "POWER",
       "decision": "SKIP",
       "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-06T18:13:26+00:00",
+      "token": "FIGHT",
+      "decision": "SKIP",
+      "reason": "DEX Screener pair unavailable"
+    },
+    {
+      "time": "2026-12-06T18:13:26+00:00",
+      "token": "AGT",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: cannot_sell_all"
+    },
+    {
+      "time": "2026-12-06T18:13:27+00:00",
+      "token": "RIVER",
+      "decision": "BUY",
+      "reason": "Virtual trade; verification passed"
     }
   ],
   "daily": {
@@ -7205,33 +7205,15 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-06T09:26:51+00:00",
+  "last_attempt": "2026-12-06T18:13:21+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "FIGHT",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "token": "AGT",
+      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
       "votes": {
         "Trend": true,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": false,
-        "New pools": false,
-        "DEX cross-check": false,
-        "Risk guard": false,
-        "Portfolio": true
-      },
-      "score": 4,
-      "dex_url": "https://dexscreener.com/bsc/0x48eb84469f5016ee5196d636cfd7acaf6811de92"
-    },
-    {
-      "token": "EVAA",
-      "address": "0xaa036928c9c0df07d525b55ea8ee690bb5a628c1",
-      "votes": {
-        "Trend": false,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
@@ -7242,31 +7224,31 @@
         "Risk guard": true,
         "Portfolio": true
       },
-      "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0x26deb24a2623cf54452ab5183e2c34551831d54d"
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
     },
     {
-      "token": "POWER",
-      "address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+      "token": "RIVER",
+      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
       "votes": {
-        "Trend": true,
+        "Trend": false,
         "Momentum": true,
-        "Dip recovery": false,
+        "Dip recovery": true,
         "Breakout": false,
         "Volume": true,
-        "Liquidity": false,
+        "Liquidity": true,
         "New pools": false,
         "DEX cross-check": true,
-        "Risk guard": false,
+        "Risk guard": true,
         "Portfolio": true
       },
-      "score": 5,
-      "dex_url": "https://dexscreener.com/bsc/0xbbeeab4170ea995619f6ec7afe62151254af668f"
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
     }
   ],
-  "screened_count": 33,
-  "candidate_count": 7,
-  "estimated_eur": 134.86,
+  "screened_count": 35,
+  "candidate_count": 5,
+  "estimated_eur": 134.68,
   "roles": [
     "Trend",
     "Momentum",
@@ -7280,5 +7262,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-06T09:26:57+00:00"
+  "last_success": "2026-12-06T18:13:27+00:00"
 }
