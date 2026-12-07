@@ -6,8 +6,8 @@
       "token": "RIVER",
       "qty": 11.211766746543995,
       "entry_usd": 0.48023639999999995,
-      "peak_usd": 0.48023639999999995,
-      "last_usd": 0.4788,
+      "peak_usd": 0.534797965532547,
+      "last_usd": 0.534797965532547,
       "cost_eur": 5.0,
       "opened": "2026-12-07T00:37:22+00:00"
     }
@@ -5986,24 +5986,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-11-21T05:35:07+00:00",
-      "token": "PIEVERSE",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-11-21T05:35:07+00:00",
-      "token": "DNA",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-11-21T06:36:51+00:00",
-      "token": "PIEVERSE",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
       "time": "2026-11-21T07:53:13+00:00",
       "token": "AKE",
       "decision": "BUY",
@@ -7064,6 +7046,24 @@
       "token": "UAI",
       "decision": "SKIP",
       "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-07T08:57:57+00:00",
+      "token": "POWER",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-07T08:57:58+00:00",
+      "token": "BTCB",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2026-12-07T08:57:58+00:00",
+      "token": "PIEVERSE",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
     }
   ],
   "daily": {
@@ -7198,15 +7198,33 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-07T00:37:17+00:00",
+  "last_attempt": "2026-12-07T08:57:53+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "RIVER",
-      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "token": "POWER",
+      "address": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
       "votes": {
-        "Trend": false,
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": true,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 6,
+      "dex_url": "https://dexscreener.com/bsc/0x5d03d8756aa1f24d9df6e12f8a2cd5aa1191e6b4"
+    },
+    {
+      "token": "BTCB",
+      "address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+      "votes": {
+        "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
@@ -7217,31 +7235,31 @@
         "Risk guard": true,
         "Portfolio": true
       },
-      "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0x6bbc40579ad1bbd243895ca0acb086bb6300d636"
     },
     {
-      "token": "UAI",
-      "address": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
+      "token": "PIEVERSE",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
       "votes": {
-        "Trend": false,
+        "Trend": true,
         "Momentum": true,
-        "Dip recovery": true,
+        "Dip recovery": false,
         "Breakout": false,
         "Volume": true,
         "Liquidity": false,
         "New pools": false,
-        "DEX cross-check": true,
+        "DEX cross-check": false,
         "Risk guard": false,
         "Portfolio": true
       },
-      "score": 5,
-      "dex_url": "https://dexscreener.com/bsc/0xae9f316db34368cb248497bf1dd7b56b3a92a94c"
+      "score": 4,
+      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
     }
   ],
-  "screened_count": 37,
-  "candidate_count": 2,
-  "estimated_eur": 134.35,
+  "screened_count": 34,
+  "candidate_count": 6,
+  "estimated_eur": 134.93,
   "roles": [
     "Trend",
     "Momentum",
@@ -7255,5 +7273,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-07T00:37:22+00:00"
+  "last_success": "2026-12-07T08:57:58+00:00"
 }
