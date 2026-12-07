@@ -1,45 +1,27 @@
 {
-  "cash_eur": 119.60096388646814,
+  "cash_eur": 119.1723503791609,
   "initial_eur": 160.0,
   "positions": {
-    "0xc9882def23bc42d53895b8361d0b1edc7570bc6a": {
-      "token": "FIST",
-      "qty": 19.198855508881735,
-      "entry_usd": 0.29008197897127613,
-      "peak_usd": 0.292156735268337,
-      "last_usd": 0.288217004774042,
-      "cost_eur": 5.0,
-      "opened": "2026-11-02T04:02:16+00:00"
-    },
     "0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5": {
       "token": "AIOT",
       "qty": 57.10804781568657,
       "entry_usd": 0.09428265727761453,
       "peak_usd": 0.09428265727761453,
-      "last_usd": 0.0940006553116795,
+      "last_usd": 0.0919457647226535,
       "cost_eur": 5.0,
       "opened": "2026-12-07T08:05:38+00:00"
+    },
+    "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
+      "token": "RIVER",
+      "qty": 10.148190658902497,
+      "entry_usd": 0.5337111493119848,
+      "peak_usd": 0.5337111493119848,
+      "last_usd": 0.532114804897293,
+      "cost_eur": 5.0,
+      "opened": "2026-12-07T21:51:56+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-13T17:57:11+00:00",
-      "side": "SELL",
-      "token": "IDOL",
-      "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-      "eur": 4.7102,
-      "pnl_eur": -0.2898,
-      "reason": "trailing stop"
-    },
-    {
-      "time": "2026-11-13T17:57:11+00:00",
-      "side": "SELL",
-      "token": "AGT",
-      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-      "eur": 4.7883,
-      "pnl_eur": -0.2117,
-      "reason": "stop loss"
-    },
     {
       "time": "2026-11-13T19:01:35+00:00",
       "side": "SELL",
@@ -2574,27 +2556,26 @@
       "address": "0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5",
       "eur": 5.0,
       "reason": "MASTER odobrio, osnovni filtri prošli"
+    },
+    {
+      "time": "2026-12-07T21:51:56+00:00",
+      "side": "SELL",
+      "token": "FIST",
+      "address": "0xc9882def23bc42d53895b8361d0b1edc7570bc6a",
+      "eur": 4.5714,
+      "pnl_eur": -0.4286,
+      "reason": "stop loss"
+    },
+    {
+      "time": "2026-12-07T21:51:56+00:00",
+      "side": "BUY",
+      "token": "RIVER",
+      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "eur": 5.0,
+      "reason": "MASTER odobrio, osnovni filtri prošli"
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-23T20:59:43+00:00",
-      "token": "FIST",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T20:59:43+00:00",
-      "token": "AIA",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T20:59:43+00:00",
-      "token": "ON",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
     {
       "time": "2026-11-23T21:59:29+00:00",
       "token": "XPIN",
@@ -3476,13 +3457,31 @@
       "token": "AIOT",
       "decision": "BUY",
       "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
+    },
+    {
+      "time": "2026-12-07T21:51:56+00:00",
+      "token": "RIVER",
+      "decision": "BUY",
+      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
+    },
+    {
+      "time": "2026-12-07T21:51:57+00:00",
+      "token": "AGT",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
+    },
+    {
+      "time": "2026-12-07T21:51:57+00:00",
+      "token": "BLESS",
+      "decision": "SKIP",
+      "reason": "Honeypot nije isključen"
     }
   ],
-  "last_success": "2026-12-07T08:05:38+00:00",
-  "last_attempt": "2026-12-07T08:05:35+00:00",
-  "screened_count": 43,
-  "eligible_count": 3,
-  "estimated_eur": 129.69,
+  "last_success": "2026-12-07T21:51:57+00:00",
+  "last_attempt": "2026-12-07T21:51:54+00:00",
+  "screened_count": 45,
+  "eligible_count": 7,
+  "estimated_eur": 128.98,
   "market_source": "GeckoTerminal BSC PancakeSwap pools",
   "security_source": "GoPlus (reject on missing/uncertain)",
   "bot_names": [
