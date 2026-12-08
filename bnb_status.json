@@ -1,26 +1,27 @@
 {
-  "cash_eur": 123.84242360506418,
+  "cash_eur": 118.84242360506418,
   "initial_eur": 160.0,
   "positions": {
     "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
       "token": "RIVER",
       "qty": 10.148190658902497,
       "entry_usd": 0.5337111493119848,
-      "peak_usd": 0.582615478708727,
-      "last_usd": 0.582615478708727,
+      "peak_usd": 0.654119815250498,
+      "last_usd": 0.654119815250498,
       "cost_eur": 5.0,
       "opened": "2026-12-07T21:51:56+00:00"
+    },
+    "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777": {
+      "token": "ALM",
+      "qty": 2564.9556907393285,
+      "entry_usd": 0.002107923742901598,
+      "peak_usd": 0.002107923742901598,
+      "last_usd": 0.00210161888624287,
+      "cost_eur": 5.0,
+      "opened": "2026-12-08T20:24:36+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-13T19:01:36+00:00",
-      "side": "BUY",
-      "token": "AKE",
-      "address": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
-      "eur": 5.0,
-      "reason": "MASTER odobrio, osnovni filtri prošli"
-    },
     {
       "time": "2026-11-13T20:01:12+00:00",
       "side": "BUY",
@@ -2564,27 +2565,17 @@
       "eur": 4.6701,
       "pnl_eur": -0.3299,
       "reason": "stop loss"
+    },
+    {
+      "time": "2026-12-08T20:24:36+00:00",
+      "side": "BUY",
+      "token": "ALM",
+      "address": "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777",
+      "eur": 5.0,
+      "reason": "MASTER odobrio, osnovni filtri prošli"
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-23T21:59:29+00:00",
-      "token": "AIA",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T21:59:29+00:00",
-      "token": "ON",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-11-23T21:59:29+00:00",
-      "token": "CYS",
-      "decision": "SKIP",
-      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
-    },
     {
       "time": "2026-11-23T21:59:30+00:00",
       "token": "AKE",
@@ -3466,13 +3457,31 @@
       "token": "ALM",
       "decision": "SKIP",
       "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
+    },
+    {
+      "time": "2026-12-08T20:24:35+00:00",
+      "token": "FIGHT",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
+    },
+    {
+      "time": "2026-12-08T20:24:36+00:00",
+      "token": "ALM",
+      "decision": "BUY",
+      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
+    },
+    {
+      "time": "2026-12-08T20:24:36+00:00",
+      "token": "ZEST",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
     }
   ],
-  "last_success": "2026-12-08T07:41:21+00:00",
-  "last_attempt": "2026-12-08T07:41:19+00:00",
-  "screened_count": 44,
-  "eligible_count": 4,
-  "estimated_eur": 129.28,
+  "last_success": "2026-12-08T20:24:36+00:00",
+  "last_attempt": "2026-12-08T20:24:33+00:00",
+  "screened_count": 45,
+  "eligible_count": 5,
+  "estimated_eur": 129.93,
   "market_source": "GeckoTerminal BSC PancakeSwap pools",
   "security_source": "GoPlus (reject on missing/uncertain)",
   "bot_names": [
