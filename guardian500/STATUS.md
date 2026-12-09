@@ -1,6 +1,6 @@
 # Čuvar 500 — PAPER
 
-- updated_at: 2026-12-08T23:56:04.529969+00:00
+- updated_at: 2026-12-09T10:39:50.526196+00:00
 - status: OK
 - cash: 483.7911161056683
 - equity_eur: 483.7911161056683
@@ -10,13 +10,16 @@
 
 ## BNB Chain i Solana
 
-{'bsc': 3, 'solana': 20}
+{'bsc': 6, 'solana': 20}
 
 | Token / adresa | Mreža | Odluka | Razlog |
 |---|---|---|---|
 | 0x570A5D26f7765Ecb712C0924E4De545B89fD43dF | bsc | SKIP | insufficient recent buys/sells |
 | 0x0efb5FD2402A0967B92551d6AF54De148504A115 | bsc | SKIP | no matching DEX pool |
-| 0xEc80Ce6ec16B0C8bef97ca0DC9ea3D605977Dc0D | bsc | SKIP | 'h24' |
+| 0x4bc7B705eda92c61e161e0B42650E33579De7777 | bsc | SKIP | liquidity below $30k |
+| Liang Rip. | bsc | SKIP | nonzero token tax |
+| 0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935 | bsc | SKIP | pool younger than 12h |
+| NATIVE | bsc | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
 | G8KhLpeBPRhM6tMroEVC72H4Fv23KtwYzU1LZK6YE4rR | solana | SKIP | insufficient recent buys/sells |
 | 2ZbaN9Dkj5HPyYUeij82PcZgHJYZ8747Ca69qdcvCh5C | solana | SKIP | insufficient recent buys/sells |
 | 5vJmAfBjsS6wEHcgQGNm69P3fbyPmUU1dVfE5j1rraVZ | solana | SKIP | insufficient recent buys/sells |
@@ -30,13 +33,13 @@
 | Ec7QYcw4RtXBvGkAsTZnq11uMbKhoyoLkCHbkLJV8V2E | solana | SKIP | volume below $20k/day |
 | FbLaAw9wKLVcvGpfE7eDL1DHmANyNUdn59dfkD4u31zC | solana | SKIP | volume below $20k/day |
 | FwtKA62k47DYe3jHmPNjspjVdc7PhipbqZjxTMfp81m6 | solana | SKIP | volume below $20k/day |
+| GcKKF1nKR6gCXUdBjm5Aw8UUaD9R13DRtDtEBfZREZfJ | solana | SKIP | volume below $20k/day |
+| TaMChY1b7Be9McHbp9uCePp8QDDGhrsCK1tAMLEnx98 | solana | SKIP | volume below $20k/day |
 | 4CX9pg8hTJCqAnpY3Xqkvt6i7aQ6UtNPPifE64vMM8r1 | solana | SKIP | volume below $20k/day |
 | 5Sqq3NWD98JkcirdDBKRxZFsoZ8f1qqpFp6DSZkoTsHd | solana | SKIP | volume below $20k/day |
+| 6ueGm9qsdDY1vFf2M6v6whVbYY2qXU6RwrqJ6ZPG9C3q | solana | SKIP | volume below $20k/day |
 | 6xKicXmEgJEZ8YeWUBKyh8iSU1kJ9fMEUbZJjQfF7dd9 | solana | SKIP | volume below $20k/day |
-| 7AEEdoP2zhMad1tkFNYyDnDB9Hjy7sb1LSB2KxAQr3EV | solana | SKIP | volume below $20k/day |
-| 8ru8EnAh6g8S2rQWji5xtvbGzh7p8v66hrtkAa85Cvxz | solana | SKIP | volume below $20k/day |
-| 97owM7j5K2ciCKjh1Efi8ix8Et9Tp7sjgnmLM2CHMamN | solana | SKIP | volume below $20k/day |
-| 9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa | solana | SKIP | volume below $20k/day |
+| 74C1DByqPfDg8YdUW7zVT3qVRAVDoie1ogWczWMzWCzK | solana | SKIP | volume below $20k/day |
 
 DEX: model naknade najmanje 0,4%, slippage 1% i mrežni trošak 0,25 EUR po strani. Nije izvediva swap ponuda. Uzorak tokena, ne cijela mreža. Nedostajući podaci = SKIP.
 
