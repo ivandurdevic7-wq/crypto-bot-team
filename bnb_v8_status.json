@@ -6,8 +6,8 @@
       "token": "RIVER",
       "qty": 8.818189631987401,
       "entry_usd": 0.6131338999999999,
-      "peak_usd": 0.641145053997874,
-      "last_usd": 0.641145053997874,
+      "peak_usd": 0.668600821184053,
+      "last_usd": 0.668600821184053,
       "cost_eur": 5.0,
       "opened": "2026-12-09T06:06:58+00:00"
     }
@@ -5986,24 +5986,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-11-21T16:23:59+00:00",
-      "token": "AKE",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
-      "time": "2026-11-21T16:23:59+00:00",
-      "token": "PIEVERSE",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-11-21T16:24:00+00:00",
-      "token": "IDOL",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
       "time": "2026-11-21T17:22:57+00:00",
       "token": "DGAI",
       "decision": "SKIP",
@@ -7064,6 +7046,24 @@
       "token": "BLESS",
       "decision": "SKIP",
       "reason": "Security unknown/risk: is_honeypot"
+    },
+    {
+      "time": "2026-12-11T04:44:03+00:00",
+      "token": "STRN",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-11T04:44:03+00:00",
+      "token": "PIEVERSE",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-11T04:44:03+00:00",
+      "token": "AGT",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: cannot_sell_all"
     }
   ],
   "daily": {
@@ -7204,16 +7204,55 @@
     },
     "2026-12-10": {
       "start_eur": 133.8109
+    },
+    "2026-12-11": {
+      "start_eur": 134.0459
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-10T10:46:37+00:00",
+  "last_attempt": "2026-12-11T04:43:58+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "BLESS",
-      "address": "0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f",
+      "token": "STRN",
+      "address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+      "votes": {
+        "Trend": false,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 4,
+      "dex_url": "https://dexscreener.com/bsc/0x6054d9031591e72f9c9ddbd6da65119888347ed0"
+    },
+    {
+      "token": "PIEVERSE",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": false,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 4,
+      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
+    },
+    {
+      "token": "AGT",
+      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
       "votes": {
         "Trend": false,
         "Momentum": true,
@@ -7227,12 +7266,12 @@
         "Portfolio": true
       },
       "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0x49986efbeedea3ab962ca95caf86919860ecc9db"
+      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
     }
   ],
-  "screened_count": 41,
-  "candidate_count": 2,
-  "estimated_eur": 133.81,
+  "screened_count": 39,
+  "candidate_count": 7,
+  "estimated_eur": 134.05,
   "roles": [
     "Trend",
     "Momentum",
@@ -7246,5 +7285,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-10T10:46:41+00:00"
+  "last_success": "2026-12-11T04:44:03+00:00"
 }
