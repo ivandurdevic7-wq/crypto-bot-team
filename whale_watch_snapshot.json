@@ -3,20 +3,54 @@
   "coverage": "sampled first 35 transactions of up to 3 recent blocks",
   "blocks_checked": 3,
   "transactions_checked": 105,
-  "matching_swap_receipts": 6,
+  "matching_swap_receipts": 17,
   "failures": 0,
   "status": "SAMPLE_COMPLETE",
   "observations": [
     {
-      "tx": "0x697cc9d55d2318071eaafa4e2e40a6a5bb2db89678b72523066835560014b3ca",
-      "block": 138962881,
+      "tx": "0x4ca95d2d16fbc2500dcbeb5d6a24d454153e1d4642488aa5a586673a165909a4",
+      "block": 139067905,
       "status": "RESEARCH_ONLY",
       "alerts": 0,
       "events": [
         {
           "status": "BELOW_THRESHOLD",
-          "min_usd": 0.72,
-          "max_usd": 0.8,
+          "min_usd": 0.1,
+          "max_usd": 0.11,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_SOLD_FOR_WBNB",
+          "tx_hash": "0x4ca95d2d16fbc2500dcbeb5d6a24d454153e1d4642488aa5a586673a165909a4"
+        }
+      ]
+    },
+    {
+      "tx": "0x4a38c5158473800dc9e1f348b36265d831a6e359897ec884416b1abeff799c04",
+      "block": 139067905,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 0.91,
+          "max_usd": 1.0,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_SOLD_FOR_WBNB",
+          "tx_hash": "0x4a38c5158473800dc9e1f348b36265d831a6e359897ec884416b1abeff799c04"
+        },
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 0.89,
+          "max_usd": 0.99,
           "threshold_usd": 10000.0,
           "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
           "quote_type": "CURRENT_INDICATIVE_ONLY",
@@ -24,20 +58,20 @@
           "historical_valuation": "UNAVAILABLE",
           "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
           "side": "TOKEN_BOUGHT_WITH_WBNB",
-          "tx_hash": "0x697cc9d55d2318071eaafa4e2e40a6a5bb2db89678b72523066835560014b3ca"
+          "tx_hash": "0x4a38c5158473800dc9e1f348b36265d831a6e359897ec884416b1abeff799c04"
         }
       ]
     },
     {
-      "tx": "0x3ea5f57e92a43e8e96735f3f2ce5246c4038ad6bd764aaec8c54c22d4368075d",
-      "block": 138962881,
+      "tx": "0x781e2ffafbb7b9521035cf74d524e8d72c3f2a0a9903df0fdf9f1e0751bba22e",
+      "block": 139067905,
       "status": "RESEARCH_ONLY",
       "alerts": 0,
       "events": [
         {
           "status": "BELOW_THRESHOLD",
-          "min_usd": 0.47,
-          "max_usd": 0.52,
+          "min_usd": 0.02,
+          "max_usd": 0.02,
           "threshold_usd": 10000.0,
           "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
           "quote_type": "CURRENT_INDICATIVE_ONLY",
@@ -45,13 +79,13 @@
           "historical_valuation": "UNAVAILABLE",
           "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
           "side": "TOKEN_BOUGHT_WITH_WBNB",
-          "tx_hash": "0x3ea5f57e92a43e8e96735f3f2ce5246c4038ad6bd764aaec8c54c22d4368075d"
+          "tx_hash": "0x781e2ffafbb7b9521035cf74d524e8d72c3f2a0a9903df0fdf9f1e0751bba22e"
         }
       ]
     },
     {
-      "tx": "0x3d18e12dc252afbff6fe7659321c5dff627bff6ab04805a360426bf7c1c38e05",
-      "block": 138962881,
+      "tx": "0x8c44a594217222e1f84210dfc78345dc2e8296146d29ed39f417952f0e3698d2",
+      "block": 139067905,
       "status": "RESEARCH_ONLY",
       "alerts": 0,
       "events": [
@@ -61,15 +95,39 @@
       ]
     },
     {
-      "tx": "0xf9f5f8458f4e71266971ace456b1faed7eb91f9864d7c23cd7c1ef6117883e8c",
-      "block": 138962879,
+      "tx": "0x2da69cd93fbe2cb0cc5cad3f1f45126af6858d32ee3a66132d61d88235d9e9a7",
+      "block": 139067905,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x30c74f8710e3c5c90f04d592ac72948752de966b0c0b14823abc72e1e603b094",
+      "block": 139067905,
       "status": "RESEARCH_ONLY",
       "alerts": 0,
       "events": [
         {
           "status": "BELOW_THRESHOLD",
-          "min_usd": 8.34,
-          "max_usd": 9.21,
+          "min_usd": 0.95,
+          "max_usd": 1.05,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_SOLD_FOR_WBNB",
+          "tx_hash": "0x30c74f8710e3c5c90f04d592ac72948752de966b0c0b14823abc72e1e603b094"
+        },
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 0.95,
+          "max_usd": 1.05,
           "threshold_usd": 10000.0,
           "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
           "quote_type": "CURRENT_INDICATIVE_ONLY",
@@ -77,34 +135,13 @@
           "historical_valuation": "UNAVAILABLE",
           "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
           "side": "TOKEN_BOUGHT_WITH_WBNB",
-          "tx_hash": "0xf9f5f8458f4e71266971ace456b1faed7eb91f9864d7c23cd7c1ef6117883e8c"
+          "tx_hash": "0x30c74f8710e3c5c90f04d592ac72948752de966b0c0b14823abc72e1e603b094"
         }
       ]
     },
     {
-      "tx": "0x8337cde4125fa1691bd4d9749ca24961f523085d6249f04e985c09567aadb202",
-      "block": 138962879,
-      "status": "RESEARCH_ONLY",
-      "alerts": 0,
-      "events": [
-        {
-          "status": "BELOW_THRESHOLD",
-          "min_usd": 9.37,
-          "max_usd": 10.36,
-          "threshold_usd": 10000.0,
-          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
-          "quote_type": "CURRENT_INDICATIVE_ONLY",
-          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
-          "historical_valuation": "UNAVAILABLE",
-          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
-          "side": "TOKEN_BOUGHT_WITH_WBNB",
-          "tx_hash": "0x8337cde4125fa1691bd4d9749ca24961f523085d6249f04e985c09567aadb202"
-        }
-      ]
-    },
-    {
-      "tx": "0x84f7eb79cff70d5aa6c80b2275cec6147b632a8b7f92ce39887644c3a00bd266",
-      "block": 138962879,
+      "tx": "0xf96580fc7a1f2e6ea641ae7244ff5da8b78db432f9dad3736c7665436e57991f",
+      "block": 139067904,
       "status": "RESEARCH_ONLY",
       "alerts": 0,
       "events": [
@@ -115,10 +152,150 @@
           "status": "UNVERIFIED_POOL_NO_ALERT"
         }
       ]
+    },
+    {
+      "tx": "0x4d378ff18d3394432b6d4ff1a0500c19e535f019183866859cba8d20d587ff6f",
+      "block": 139067904,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x2e778fdc4d57f7b2b4f76256966dbdc529cca439efbac4a9952ae67737866b1d",
+      "block": 139067904,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x9252efa900fbd15b265cc9699a36b99480d315eef10faa11a5ceb8ba32c22f1c",
+      "block": 139067904,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 47.89,
+          "max_usd": 52.93,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_BOUGHT_WITH_WBNB",
+          "tx_hash": "0x9252efa900fbd15b265cc9699a36b99480d315eef10faa11a5ceb8ba32c22f1c"
+        }
+      ]
+    },
+    {
+      "tx": "0x1379757dfa0d53d10779d461609536bceb4f2e958b0d3e243f98dcb6380d4616",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x9f4fcf09c48c75f271afcc2272dd69b3b312f73565a6ac1c345bbe176978910e",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 14.94,
+          "max_usd": 16.52,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_SOLD_FOR_WBNB",
+          "tx_hash": "0x9f4fcf09c48c75f271afcc2272dd69b3b312f73565a6ac1c345bbe176978910e"
+        }
+      ]
+    },
+    {
+      "tx": "0x60f7a7c08b64aa9dfab70e74b870e9fd4fa769734afdccb1c0d2cb1ac82d3549",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x0c9068f9d1894241247797743d99d8e8981419cae323af77daa3a34029184a6b",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x9cdb4c1530c30dc96d742d23e284d3d568ced2c1ba9a119367585412d34a2640",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "BELOW_THRESHOLD",
+          "min_usd": 31.58,
+          "max_usd": 34.9,
+          "threshold_usd": 10000.0,
+          "price_method": "DAILY_LOW_HIGH_BOUNDS_NOT_TRANSACTION_PRICE",
+          "quote_type": "CURRENT_INDICATIVE_ONLY",
+          "quote_pair": "0x16b9a82891338f9bA80E2D6970FddA79D1eb0daE",
+          "historical_valuation": "UNAVAILABLE",
+          "price_buffer": "PLUS_MINUS_5_PERCENT_NOT_STATISTICAL",
+          "side": "TOKEN_SOLD_FOR_WBNB",
+          "tx_hash": "0x9cdb4c1530c30dc96d742d23e284d3d568ced2c1ba9a119367585412d34a2640"
+        }
+      ]
+    },
+    {
+      "tx": "0x67b1915aa60461eabb7490f3ebdab7e99e221eaee3c5dfe093ee8bf5584009ad",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
+    },
+    {
+      "tx": "0x8471100943657d11c503a256a227ffd3e9a1fb4769b3b33989e7715641be7213",
+      "block": 139067903,
+      "status": "RESEARCH_ONLY",
+      "alerts": 0,
+      "events": [
+        {
+          "status": "UNVERIFIED_POOL_NO_ALERT"
+        }
+      ]
     }
   ],
   "alert_count": 0,
-  "generated_at_utc": "2026-12-12T18:34:44.503442+00:00",
+  "generated_at_utc": "2026-12-13T07:43:07.579419+00:00",
   "orders_enabled": false,
   "warning": "Not comprehensive chain monitoring; USD values indicative and unfit for trade execution."
 }
