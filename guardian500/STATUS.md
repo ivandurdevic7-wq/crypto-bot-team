@@ -1,45 +1,43 @@
 # Čuvar 500 — PAPER
 
-- updated_at: 2026-12-17T19:58:00.135998+00:00
+- updated_at: 2026-12-17T23:35:48.497780+00:00
 - status: OK
 - cash: 361.31661193746004
-- equity_eur: 482.1102412898516
-- pnl_eur: -17.889758710148385
+- equity_eur: 478.7988887423285
+- pnl_eur: -21.201111257671528
 - halted: False
 - decisions: ['XBTEUR: HOLD', 'ETHEUR: HOLD', 'SOLEUR: WAIT']
 
 ## BNB Chain i Solana
 
-{'bsc': 6, 'solana': 20}
+{'bsc': 4, 'solana': 20}
 
 | Token / adresa | Mreža | Odluka | Razlog |
 |---|---|---|---|
-| SOL | bsc | SKIP | risk/unknown: is_proxy |
-| 0x8EaA5Dd62c64212f1313717Dc83EA23a32068888 | bsc | SKIP | volume below $20k/day |
-| 0xe442Ca5f978D4fDAa4439572A4e02Ca87171643d | bsc | SKIP | volume below $20k/day |
+| 0x570A5D26f7765Ecb712C0924E4De545B89fD43dF | bsc | SKIP | insufficient recent buys/sells |
 | 0x0efb5FD2402A0967B92551d6AF54De148504A115 | bsc | SKIP | liquidity below $30k |
-| 0x5384D176485abf7bFA98C97092771c6DB24E7777 | bsc | SKIP | pool younger than 12h |
-| 0x14233bA7106D1a3C2db6F9d6f5B216956a201072 | bsc | SKIP | no matching DEX pool |
-| 9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa | solana | SKIP | insufficient recent buys/sells |
+| 0x8EaA5Dd62c64212f1313717Dc83EA23a32068888 | bsc | SKIP | volume below $20k/day |
+| 0x8c404241312bcB2bAD68033F26403472d07d7777 | bsc | SKIP | no matching DEX pool |
 | GJutE81tpeqYfwoQkDdCQFLW7vzVxwwu1MUcF4c5qs87 | solana | SKIP | insufficient recent buys/sells |
+| WBNB | solana | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
 | FwbuVha8zZxY6mnvFKcbPquL4ni5TWin9pGHTFtB74FY | solana | SKIP | volume below $20k/day |
+| vZdewty5gnAZfn2xKFA9cBQAwNwNcqow2mPUbPaXpJ9 | solana | SKIP | volume below $20k/day |
 | 6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G | solana | SKIP | volume below $20k/day |
-| 8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp | solana | SKIP | liquidity below $30k |
-| AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump | solana | SKIP | pool younger than 12h |
-| BiL5Y5wK3UWag893a4CThkezPrXhDPaY3XbPoqc8hHCF | solana | SKIP | 'liquidity' |
-| BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump | solana | SKIP | 'liquidity' |
-| TITTY | solana | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
-| CVRFw8hTnP2e4sKgv1dd7Y1C1hxP4DsqJz8b6CdTpump | solana | SKIP | 'liquidity' |
-| D7zweePrcNPqBqH5aYarKvUiZK5o95fY3SJCc9STpump | solana | SKIP | 'liquidity' |
-| SI | solana | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
-| H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME | solana | SKIP | liquidity below $30k |
-| H2yLM5jMsficKgxQLARen64WiHcuwGuaLQ5Zr43hpump | solana | SKIP | 'liquidity' |
-| J2mfirATGrFM6hjN6beL7kv262NhvZkyDJqLMhHxpump | solana | SKIP | 'liquidity' |
-| nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia | solana | SKIP | liquidity below $30k |
-| qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded | solana | SKIP | 'liquidity' |
-| 28xtZtCvJDnk2jM5FtUen4j1sX9XxLppubpSet4Cpump | solana | SKIP | 'liquidity' |
-| 33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump | solana | SKIP | 'liquidity' |
-| 3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH | solana | SKIP | liquidity below $30k |
+| 7ULLTTu3hWpihT2WcREy8hasy5M7AC74nj8fNTDb76j7 | solana | SKIP | 'liquidity' |
+| 7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump | solana | SKIP | 'liquidity' |
+| 7vQVyJtye33J1wYihCwCEd8f5hKm6nG67doDHvXFpump | solana | SKIP | liquidity below $30k |
+| OPENSEA | solana | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
+| 9RmDy6PUNQpVW8rUL4GmiedUn47VjsXxPksQ3stDpump | solana | SKIP | 'liquidity' |
+| 9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump | solana | SKIP | liquidity below $30k |
+| AqMvCLysVTy1LSJ2izG4gDDyDG1LwfZPycQngs5ipump | solana | SKIP | 'liquidity' |
+| AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch | solana | SKIP | pool younger than 12h |
+| AwYnTCm3JDBscYjJUfRo8CXAAMwmqLmEYmJaT4aQpump | solana | SKIP | liquidity below $30k |
+| BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN | solana | SKIP | 'liquidity' |
+| GŌNG | solana | EARLY_WATCH | research only: 24h volume below $20k PAPER gate |
+| CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump | solana | SKIP | liquidity below $30k |
+| Cek7J1DcQHE5DYy1Q8VH8yVinoqS8BG3Tz2eL2mCNoCT | solana | SKIP | no matching DEX pool |
+| DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump | solana | SKIP | liquidity below $30k |
+| Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump | solana | SKIP | liquidity below $30k |
 
 DEX: model naknade najmanje 0,4%, slippage 1% i mrežni trošak 0,25 EUR po strani. Nije izvediva swap ponuda. Uzorak tokena, ne cijela mreža. Nedostajući podaci = SKIP.
 
