@@ -491,9 +491,9 @@
   "peak": 500.15215880979923,
   "halted": false,
   "seen": {
-    "XBTEUR": 1797469200,
-    "ETHEUR": 1797469200,
-    "SOLEUR": 1797469200
+    "XBTEUR": 1797490800,
+    "ETHEUR": 1797490800,
+    "SOLEUR": 1797490800
   },
   "cooldown": {
     "XBTEUR": 1797218636.9934611,
@@ -504,7 +504,7 @@
   "day_start": 481.75548258328,
   "day_paused": false,
   "equity_eur": 481.75548258328,
-  "updated_at": "2026-12-17T02:28:53.137757+00:00",
+  "updated_at": "2026-12-17T08:52:13.779972+00:00",
   "status": "OK",
   "decisions": [
     "XBTEUR: WAIT",
@@ -513,44 +513,44 @@
   ],
   "quotes": {
     "XBTEUR": {
-      "bid": 41932.4,
-      "ask": 41932.5,
-      "candle": 1797469200,
+      "bid": 42155.4,
+      "ask": 42155.5,
+      "candle": 1797490800,
       "entry": false,
-      "breakout": true,
+      "breakout": false,
       "trend": false,
       "exit": false,
       "liquid": true,
-      "volume_eur": 67978748.78205533
+      "volume_eur": 64613241.11139712
     },
     "ETHEUR": {
-      "bid": 1299.97,
-      "ask": 1300.16,
-      "candle": 1797469200,
+      "bid": 1313.35,
+      "ask": 1313.39,
+      "candle": 1797490800,
       "entry": false,
-      "breakout": true,
+      "breakout": false,
       "trend": false,
       "exit": false,
       "liquid": true,
-      "volume_eur": 16787647.97953934
+      "volume_eur": 16721252.897913298
     },
     "SOLEUR": {
-      "bid": 51.68,
-      "ask": 51.69,
-      "candle": 1797469200,
+      "bid": 52.58,
+      "ask": 52.59,
+      "candle": 1797490800,
       "entry": false,
       "breakout": true,
       "trend": false,
       "exit": false,
       "liquid": true,
-      "volume_eur": 5951385.300435924
+      "volume_eur": 6041461.050773912
     }
   },
   "pnl_eur": -18.244517416719987,
   "dex_watch": {},
   "dex_scan": {
-    "checked_at": 1797474533.1377573,
-    "discovered": 43,
+    "checked_at": 1797497533.7799723,
+    "discovered": 37,
     "checked": 26,
     "by_chain": {
       "bsc": 6,
@@ -562,31 +562,35 @@
         "key": "bsc:0x570a5d26f7765ecb712c0924e4de545b89fd43df",
         "chain": "bsc",
         "address": "0x570A5D26f7765Ecb712C0924E4De545B89fD43dF",
-        "checked_at": 1797474533.1377573,
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
         "lp_protection": {
           "status": "NOT_CHECKED"
         },
-        "symbol": "SOL",
-        "pool": "0xbFFEc96e8f3b5058B1817c14E4380758Fada01EF",
-        "liquidity_usd": 746490.07,
-        "price_usd": 55.29,
-        "liquidity_observation": {
-          "pool": "0xbFFEc96e8f3b5058B1817c14E4380758Fada01EF",
-          "usd": 746490.07,
-          "at": 1797474533.1377573
-        },
-        "liquidity_drop_alert": false,
         "status": "SKIP",
-        "reason": "risk/unknown: is_proxy"
+        "reason": "insufficient recent buys/sells"
+      },
+      {
+        "key": "bsc:0xe442ca5f978d4fdaa4439572a4e02ca87171643d",
+        "chain": "bsc",
+        "address": "0xe442Ca5f978D4fDAa4439572A4e02Ca87171643d",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "volume below $20k/day"
       },
       {
         "key": "bsc:0x0efb5fd2402a0967b92551d6af54de148504a115",
         "chain": "bsc",
         "address": "0x0efb5FD2402A0967B92551d6AF54De148504A115",
-        "checked_at": 1797474533.1377573,
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -597,10 +601,24 @@
         "reason": "no matching DEX pool"
       },
       {
-        "key": "bsc:0x03a5df0cec593787cbf55b7bb47b1603060d7777",
+        "key": "bsc:0x8eaa5dd62c64212f1313717dc83ea23a32068888",
         "chain": "bsc",
-        "address": "0x03a5df0Cec593787cbF55B7Bb47B1603060D7777",
-        "checked_at": 1797474533.1377573,
+        "address": "0x8EaA5Dd62c64212f1313717Dc83EA23a32068888",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "volume below $20k/day"
+      },
+      {
+        "key": "bsc:0xc4807907aaea6f6e3c3d9148ac305dd8f7847777",
+        "chain": "bsc",
+        "address": "0xC4807907aaeA6f6e3C3D9148AC305dd8F7847777",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -614,7 +632,7 @@
         "key": "bsc:0x14233ba7106d1a3c2db6f9d6f5b216956a201072",
         "chain": "bsc",
         "address": "0x14233bA7106D1a3C2db6F9d6f5B216956a201072",
-        "checked_at": 1797474533.1377573,
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -625,52 +643,34 @@
         "reason": "no matching DEX pool"
       },
       {
-        "key": "bsc:0x5c2ca74e067f0e2b6249ba9c10b6020351cd7777",
-        "chain": "bsc",
-        "address": "0x5c2Ca74e067f0e2b6249ba9c10B6020351CD7777",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "insufficient recent buys/sells"
-      },
-      {
-        "key": "bsc:0xd7ab9513476ec7f2a27b1d5965ddcfe771637777",
-        "chain": "bsc",
-        "address": "0xd7Ab9513476EC7F2a27B1D5965ddcFe771637777",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "liquidity below $30k"
-      },
-      {
-        "key": "solana:2ZbaN9Dkj5HPyYUeij82PcZgHJYZ8747Ca69qdcvCh5C",
+        "key": "solana:So11111111111111111111111111111111111111112",
         "chain": "solana",
-        "address": "2ZbaN9Dkj5HPyYUeij82PcZgHJYZ8747Ca69qdcvCh5C",
-        "checked_at": 1797474533.1377573,
+        "address": "So11111111111111111111111111111111111111112",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
         "lp_protection": {
           "status": "NOT_CHECKED"
         },
+        "symbol": "SOL",
+        "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+        "liquidity_usd": 13886070.41,
+        "price_usd": 56.25,
+        "liquidity_observation": {
+          "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "usd": 13886070.41,
+          "at": 1797497533.7799723
+        },
+        "liquidity_drop_alert": false,
         "status": "SKIP",
-        "reason": "insufficient recent buys/sells"
+        "reason": "'current_fee_rate'"
       },
       {
         "key": "solana:9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa",
         "chain": "solana",
         "address": "9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa",
-        "checked_at": 1797474533.1377573,
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -681,80 +681,10 @@
         "reason": "insufficient recent buys/sells"
       },
       {
-        "key": "solana:AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u",
+        "key": "solana:FwbuVha8zZxY6mnvFKcbPquL4ni5TWin9pGHTFtB74FY",
         "chain": "solana",
-        "address": "AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "insufficient recent buys/sells"
-      },
-      {
-        "key": "solana:Ec7QYcw4RtXBvGkAsTZnq11uMbKhoyoLkCHbkLJV8V2E",
-        "chain": "solana",
-        "address": "Ec7QYcw4RtXBvGkAsTZnq11uMbKhoyoLkCHbkLJV8V2E",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "volume below $20k/day"
-      },
-      {
-        "key": "solana:FbLaAw9wKLVcvGpfE7eDL1DHmANyNUdn59dfkD4u31zC",
-        "chain": "solana",
-        "address": "FbLaAw9wKLVcvGpfE7eDL1DHmANyNUdn59dfkD4u31zC",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "volume below $20k/day"
-      },
-      {
-        "key": "solana:FwtKA62k47DYe3jHmPNjspjVdc7PhipbqZjxTMfp81m6",
-        "chain": "solana",
-        "address": "FwtKA62k47DYe3jHmPNjspjVdc7PhipbqZjxTMfp81m6",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "volume below $20k/day"
-      },
-      {
-        "key": "solana:5Sqq3NWD98JkcirdDBKRxZFsoZ8f1qqpFp6DSZkoTsHd",
-        "chain": "solana",
-        "address": "5Sqq3NWD98JkcirdDBKRxZFsoZ8f1qqpFp6DSZkoTsHd",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "volume below $20k/day"
-      },
-      {
-        "key": "solana:5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv",
-        "chain": "solana",
-        "address": "5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv",
-        "checked_at": 1797474533.1377573,
+        "address": "FwbuVha8zZxY6mnvFKcbPquL4ni5TWin9pGHTFtB74FY",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -768,7 +698,7 @@
         "key": "solana:6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G",
         "chain": "solana",
         "address": "6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G",
-        "checked_at": 1797474533.1377573,
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -779,10 +709,10 @@
         "reason": "volume below $20k/day"
       },
       {
-        "key": "solana:6xKicXmEgJEZ8YeWUBKyh8iSU1kJ9fMEUbZJjQfF7dd9",
+        "key": "solana:7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
         "chain": "solana",
-        "address": "6xKicXmEgJEZ8YeWUBKyh8iSU1kJ9fMEUbZJjQfF7dd9",
-        "checked_at": 1797474533.1377573,
+        "address": "7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -790,13 +720,13 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "liquidity below $30k"
       },
       {
-        "key": "solana:97owM7j5K2ciCKjh1Efi8ix8Et9Tp7sjgnmLM2CHMamN",
+        "key": "solana:88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
         "chain": "solana",
-        "address": "97owM7j5K2ciCKjh1Efi8ix8Et9Tp7sjgnmLM2CHMamN",
-        "checked_at": 1797474533.1377573,
+        "address": "88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -804,13 +734,13 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "liquidity below $30k"
       },
       {
-        "key": "solana:AvU2iYyDk3mwHkqaAqTahRXPniXvuJc5DmpBYRK97688",
+        "key": "solana:8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
         "chain": "solana",
-        "address": "AvU2iYyDk3mwHkqaAqTahRXPniXvuJc5DmpBYRK97688",
-        "checked_at": 1797474533.1377573,
+        "address": "8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -818,13 +748,13 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "'liquidity'"
       },
       {
-        "key": "solana:CkH8iAKJhdAvLj9EijKdYwpbhrq6wjmFRZLSu5Rgsjrp",
+        "key": "solana:9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
         "chain": "solana",
-        "address": "CkH8iAKJhdAvLj9EijKdYwpbhrq6wjmFRZLSu5Rgsjrp",
-        "checked_at": 1797474533.1377573,
+        "address": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -832,13 +762,13 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "liquidity below $30k"
       },
       {
-        "key": "solana:Cqnm4mkL5tAfBmKqqSwvg4zT2SQWBUuT3DGxhgg21FmM",
+        "key": "solana:CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump",
         "chain": "solana",
-        "address": "Cqnm4mkL5tAfBmKqqSwvg4zT2SQWBUuT3DGxhgg21FmM",
-        "checked_at": 1797474533.1377573,
+        "address": "CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -846,13 +776,13 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "'liquidity'"
       },
       {
-        "key": "solana:EPPiSnGoWRcAV8XhPEokxCw4y6CH2LV6nzSo1YsGSEnj",
+        "key": "solana:DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
         "chain": "solana",
-        "address": "EPPiSnGoWRcAV8XhPEokxCw4y6CH2LV6nzSo1YsGSEnj",
-        "checked_at": 1797474533.1377573,
+        "address": "DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -860,13 +790,107 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "volume below $20k/day"
+        "reason": "'liquidity'"
       },
       {
-        "key": "solana:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+        "key": "solana:DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump",
         "chain": "solana",
-        "address": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-        "checked_at": 1797474533.1377573,
+        "address": "DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "symbol": "MCU",
+        "pool": "6QFgJR1fApPUCD8zq5oAzwM5FN4V1VDJJUKjnoGTFaqQ",
+        "liquidity_usd": 175351.6,
+        "price_usd": 0.002871,
+        "liquidity_observation": {
+          "pool": "6QFgJR1fApPUCD8zq5oAzwM5FN4V1VDJJUKjnoGTFaqQ",
+          "usd": 175351.6,
+          "at": 1797497533.7799723
+        },
+        "liquidity_drop_alert": false,
+        "status": "SKIP",
+        "reason": "'current_fee_rate'"
+      },
+      {
+        "key": "solana:EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump",
+        "chain": "solana",
+        "address": "EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "'liquidity'"
+      },
+      {
+        "key": "solana:EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
+        "chain": "solana",
+        "address": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "liquidity below $30k"
+      },
+      {
+        "key": "solana:GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+        "chain": "solana",
+        "address": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "liquidity below $30k"
+      },
+      {
+        "key": "solana:GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+        "chain": "solana",
+        "address": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "liquidity below $30k"
+      },
+      {
+        "key": "solana:GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump",
+        "chain": "solana",
+        "address": "GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "SKIP",
+        "reason": "'liquidity'"
+      },
+      {
+        "key": "solana:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+        "chain": "solana",
+        "address": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -877,10 +901,29 @@
         "reason": "pool younger than 12h"
       },
       {
-        "key": "solana:Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump",
+        "key": "solana:Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
         "chain": "solana",
-        "address": "Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump",
-        "checked_at": 1797474533.1377573,
+        "address": "Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
+        "checked_at": 1797497533.7799723,
+        "sell_simulation": {
+          "status": "NOT_CHECKED"
+        },
+        "lp_protection": {
+          "status": "NOT_CHECKED"
+        },
+        "status": "EARLY_WATCH",
+        "reason": "research only: 24h volume below $20k PAPER gate",
+        "symbol": "GOATCOIN",
+        "pool": "28zYfGBJwsnwx5npjXQ9CyJZS4Ueko7DUDQdmp8FA5Ny",
+        "volume_usd_24h": 12655.8,
+        "research_only": true,
+        "trade_eligible": false
+      },
+      {
+        "key": "solana:YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+        "chain": "solana",
+        "address": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -891,10 +934,10 @@
         "reason": "liquidity below $30k"
       },
       {
-        "key": "solana:FWLYodNACuhR6yxfVWmd8Xuf6MbfWAn8B37DovNWpump",
+        "key": "solana:hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
         "chain": "solana",
-        "address": "FWLYodNACuhR6yxfVWmd8Xuf6MbfWAn8B37DovNWpump",
-        "checked_at": 1797474533.1377573,
+        "address": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
+        "checked_at": 1797497533.7799723,
         "sell_simulation": {
           "status": "NOT_CHECKED"
         },
@@ -902,58 +945,31 @@
           "status": "NOT_CHECKED"
         },
         "status": "SKIP",
-        "reason": "liquidity below $30k"
-      },
-      {
-        "key": "solana:Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump",
-        "chain": "solana",
-        "address": "Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "'liquidity'"
-      },
-      {
-        "key": "solana:JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
-        "chain": "solana",
-        "address": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
-        "checked_at": 1797474533.1377573,
-        "sell_simulation": {
-          "status": "NOT_CHECKED"
-        },
-        "lp_protection": {
-          "status": "NOT_CHECKED"
-        },
-        "status": "SKIP",
-        "reason": "'liquidity'"
+        "reason": "no matching DEX pool"
       }
     ],
     "skip_reasons": {
-      "risk/unknown: is_proxy": 1,
-      "no matching DEX pool": 2,
-      "liquidity below $30k": 4,
-      "insufficient recent buys/sells": 4,
-      "volume below $20k/day": 12,
+      "insufficient recent buys/sells": 2,
+      "volume below $20k/day": 4,
+      "no matching DEX pool": 3,
+      "liquidity below $30k": 8,
+      "'current_fee_rate'": 2,
+      "'liquidity'": 5,
       "pool younger than 12h": 1,
-      "'liquidity'": 2
+      "research only: 24h volume below $20k PAPER gate": 1
     },
-    "early_watch_count": 0,
+    "early_watch_count": 1,
     "early_watch_volume_usd": 10000,
     "paper_volume_usd": 20000,
-    "retry_queued": 23,
+    "retry_queued": 18,
     "retry_inspected": 0,
     "coverage": "bounded sample; not all tokens",
     "sell_check": "BNB provider simulation required; Solana unintegrated => no new DEX entry"
   },
   "source_errors": [],
-  "last_attempt": "2026-12-17T02:28:53.137757+00:00",
+  "last_attempt": "2026-12-17T08:52:13.779972+00:00",
   "safety_version": 3,
-  "last_cycle_completed_at": "2026-12-17T02:28:57.807499+00:00",
+  "last_cycle_completed_at": "2026-12-17T08:52:18.879494+00:00",
   "pending_exit_checks": [],
   "exit_rules": {
     "take_profit_pct": 10,
@@ -1328,106 +1344,96 @@
       "pool": "0xCB37A7F70DA9FC39252adF60A51363cd930312eA",
       "usd": 198049.2,
       "at": 1797318254.5134325
+    },
+    "solana:So11111111111111111111111111111111111111112": {
+      "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "usd": 13886070.41,
+      "at": 1797497533.7799723
+    },
+    "solana:DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump": {
+      "pool": "6QFgJR1fApPUCD8zq5oAzwM5FN4V1VDJJUKjnoGTFaqQ",
+      "usd": 175351.6,
+      "at": 1797497533.7799723
     }
   },
   "dex_retry": {
+    "bsc:0x570a5d26f7765ecb712c0924e4de545b89fd43df": {
+      "last_checked": 1797497533.7799723,
+      "reason": "insufficient recent buys/sells"
+    },
+    "bsc:0xe442ca5f978d4fdaa4439572a4e02ca87171643d": {
+      "last_checked": 1797497533.7799723,
+      "reason": "volume below $20k/day"
+    },
     "bsc:0x0efb5fd2402a0967b92551d6af54de148504a115": {
-      "last_checked": 1797474533.1377573,
+      "last_checked": 1797497533.7799723,
       "reason": "no matching DEX pool"
     },
-    "bsc:0x03a5df0cec593787cbf55b7bb47b1603060d7777": {
-      "last_checked": 1797474533.1377573,
+    "bsc:0x8eaa5dd62c64212f1313717dc83ea23a32068888": {
+      "last_checked": 1797497533.7799723,
+      "reason": "volume below $20k/day"
+    },
+    "bsc:0xc4807907aaea6f6e3c3d9148ac305dd8f7847777": {
+      "last_checked": 1797497533.7799723,
       "reason": "liquidity below $30k"
     },
     "bsc:0x14233ba7106d1a3c2db6f9d6f5b216956a201072": {
-      "last_checked": 1797474533.1377573,
+      "last_checked": 1797497533.7799723,
       "reason": "no matching DEX pool"
     },
-    "bsc:0x5c2ca74e067f0e2b6249ba9c10b6020351cd7777": {
-      "last_checked": 1797474533.1377573,
-      "reason": "insufficient recent buys/sells"
-    },
-    "bsc:0xd7ab9513476ec7f2a27b1d5965ddcfe771637777": {
-      "last_checked": 1797474533.1377573,
-      "reason": "liquidity below $30k"
-    },
-    "solana:2ZbaN9Dkj5HPyYUeij82PcZgHJYZ8747Ca69qdcvCh5C": {
-      "last_checked": 1797474533.1377573,
-      "reason": "insufficient recent buys/sells"
-    },
     "solana:9gP2kCy3wA1ctvYWQk75guqXuHfrEomqydHLtcTCqiLa": {
-      "last_checked": 1797474533.1377573,
+      "last_checked": 1797497533.7799723,
       "reason": "insufficient recent buys/sells"
     },
-    "solana:AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u": {
-      "last_checked": 1797474533.1377573,
-      "reason": "insufficient recent buys/sells"
-    },
-    "solana:Ec7QYcw4RtXBvGkAsTZnq11uMbKhoyoLkCHbkLJV8V2E": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
-    },
-    "solana:FbLaAw9wKLVcvGpfE7eDL1DHmANyNUdn59dfkD4u31zC": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
-    },
-    "solana:FwtKA62k47DYe3jHmPNjspjVdc7PhipbqZjxTMfp81m6": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
-    },
-    "solana:5Sqq3NWD98JkcirdDBKRxZFsoZ8f1qqpFp6DSZkoTsHd": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
-    },
-    "solana:5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv": {
-      "last_checked": 1797474533.1377573,
+    "solana:FwbuVha8zZxY6mnvFKcbPquL4ni5TWin9pGHTFtB74FY": {
+      "last_checked": 1797497533.7799723,
       "reason": "volume below $20k/day"
     },
     "solana:6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G": {
-      "last_checked": 1797474533.1377573,
+      "last_checked": 1797497533.7799723,
       "reason": "volume below $20k/day"
     },
-    "solana:6xKicXmEgJEZ8YeWUBKyh8iSU1kJ9fMEUbZJjQfF7dd9": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:97owM7j5K2ciCKjh1Efi8ix8Et9Tp7sjgnmLM2CHMamN": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:AvU2iYyDk3mwHkqaAqTahRXPniXvuJc5DmpBYRK97688": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:CkH8iAKJhdAvLj9EijKdYwpbhrq6wjmFRZLSu5Rgsjrp": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:Cqnm4mkL5tAfBmKqqSwvg4zT2SQWBUuT3DGxhgg21FmM": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:EPPiSnGoWRcAV8XhPEokxCw4y6CH2LV6nzSo1YsGSEnj": {
-      "last_checked": 1797474533.1377573,
-      "reason": "volume below $20k/day"
+    "solana:GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump": {
+      "last_checked": 1797497533.7799723,
+      "reason": "liquidity below $30k"
     },
-    "solana:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": {
-      "last_checked": 1797474533.1377573,
+    "solana:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M": {
+      "last_checked": 1797497533.7799723,
       "reason": "pool younger than 12h"
     },
-    "solana:Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump": {
-      "last_checked": 1797474533.1377573,
+    "solana:YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3": {
+      "last_checked": 1797497533.7799723,
       "reason": "liquidity below $30k"
     },
-    "solana:FWLYodNACuhR6yxfVWmd8Xuf6MbfWAn8B37DovNWpump": {
-      "last_checked": 1797474533.1377573,
-      "reason": "liquidity below $30k"
+    "solana:hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41": {
+      "last_checked": 1797497533.7799723,
+      "reason": "no matching DEX pool"
     }
   },
   "entry_diagnostics": {
     "XBTEUR": {
-      "checked_at": "2026-12-17T02:28:53.137757+00:00",
-      "candle": 1797469200,
+      "checked_at": "2026-12-17T08:52:13.779972+00:00",
+      "candle": 1797490800,
       "breakout_window_hours": 10,
       "checks": {
         "new_candle": true,
@@ -1439,18 +1445,19 @@
         "cooldown_complete": true,
         "position_limit": true,
         "not_already_held": true,
-        "breakout": true,
+        "breakout": false,
         "trend": false
       },
       "blocked_by": [
         "entry_signal",
+        "breakout",
         "trend"
       ],
       "note": "Diagnostic only; not a trading instruction"
     },
     "ETHEUR": {
-      "checked_at": "2026-12-17T02:28:53.137757+00:00",
-      "candle": 1797469200,
+      "checked_at": "2026-12-17T08:52:13.779972+00:00",
+      "candle": 1797490800,
       "breakout_window_hours": 10,
       "checks": {
         "new_candle": true,
@@ -1462,18 +1469,19 @@
         "cooldown_complete": true,
         "position_limit": true,
         "not_already_held": true,
-        "breakout": true,
+        "breakout": false,
         "trend": false
       },
       "blocked_by": [
         "entry_signal",
+        "breakout",
         "trend"
       ],
       "note": "Diagnostic only; not a trading instruction"
     },
     "SOLEUR": {
-      "checked_at": "2026-12-17T02:28:53.137757+00:00",
-      "candle": 1797469200,
+      "checked_at": "2026-12-17T08:52:13.779972+00:00",
+      "candle": 1797490800,
       "breakout_window_hours": 10,
       "checks": {
         "new_candle": true,
