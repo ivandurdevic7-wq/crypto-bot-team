@@ -7,7 +7,7 @@
       "qty": 5.158394487081391,
       "entry_usd": 1.035096,
       "peak_usd": 1.035096,
-      "last_usd": 1.032,
+      "last_usd": 1.02035530442315,
       "cost_eur": 5.0,
       "opened": "2026-12-18T07:10:34+00:00"
     }
@@ -6006,24 +6006,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-11-22T17:23:39+00:00",
-      "token": "DGAI",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_mintable"
-    },
-    {
-      "time": "2026-11-22T18:18:17+00:00",
-      "token": "ARIA",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
-      "time": "2026-11-22T18:18:17+00:00",
-      "token": "JAGENT",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_mintable"
-    },
-    {
       "time": "2026-11-22T19:30:25+00:00",
       "token": "DGAI",
       "decision": "SKIP",
@@ -7084,6 +7066,24 @@
       "token": "RIVER",
       "decision": "BUY",
       "reason": "Virtual trade; verification passed"
+    },
+    {
+      "time": "2026-12-18T14:22:09+00:00",
+      "token": "STRN",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-18T14:22:09+00:00",
+      "token": "STAR",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2026-12-18T14:22:10+00:00",
+      "token": "CLO",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
     }
   ],
   "daily": {
@@ -7251,31 +7251,31 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-18T07:10:29+00:00",
+  "last_attempt": "2026-12-18T14:22:05+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "O",
-      "address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
+      "token": "STRN",
+      "address": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
       "votes": {
-        "Trend": false,
+        "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
         "Volume": true,
-        "Liquidity": true,
+        "Liquidity": false,
         "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
+        "DEX cross-check": false,
+        "Risk guard": false,
         "Portfolio": true
       },
-      "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56"
+      "score": 4,
+      "dex_url": "https://dexscreener.com/bsc/0x9ba3c051f525681a11559d340d06f92ca1aa08b4"
     },
     {
-      "token": "RIVER",
-      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+      "token": "STAR",
+      "address": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
       "votes": {
         "Trend": true,
         "Momentum": true,
@@ -7289,12 +7289,30 @@
         "Portfolio": true
       },
       "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+      "dex_url": "https://dexscreener.com/bsc/0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af"
+    },
+    {
+      "token": "CLO",
+      "address": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+      "votes": {
+        "Trend": false,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 4,
+      "dex_url": "https://dexscreener.com/bsc/0xea4d99d5fbbb904ee980c86ee2d376c36cfa0434"
     }
   ],
-  "screened_count": 39,
-  "candidate_count": 5,
-  "estimated_eur": 132.13,
+  "screened_count": 42,
+  "candidate_count": 8,
+  "estimated_eur": 132.07,
   "roles": [
     "Trend",
     "Momentum",
@@ -7308,5 +7326,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-18T07:10:34+00:00"
+  "last_success": "2026-12-18T14:22:10+00:00"
 }
