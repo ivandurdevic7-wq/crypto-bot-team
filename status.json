@@ -1,11 +1,18 @@
 {
-  "cash": 141.09198526662408,
+  "cash": 136.09198526662408,
   "positions": {
     "PEPEUSDT": {
       "qty": 1547476.6612697649,
       "entry": 3.4834799999999996e-06,
-      "last": 3.88e-06,
+      "last": 4.04e-06,
       "opened": "2026-12-06T13:14:17+00:00",
+      "cost_eur": 5.0
+    },
+    "ZECUSDT": {
+      "qty": 0.006833270297021736,
+      "entry": 782.8820999999999,
+      "last": 782.0,
+      "opened": "2026-12-22T21:52:10+00:00",
       "cost_eur": 5.0
     }
   },
@@ -982,24 +989,25 @@
       "token": "EIGENUSDT",
       "eur": 4.8263,
       "reason": "Stop-loss 3% na satnoj provjeri"
+    },
+    {
+      "time": "2026-12-22T21:52:10+00:00",
+      "side": "BUY",
+      "token": "ZECUSDT",
+      "eur": 5.0,
+      "rise_1h": 7.84,
+      "confirmations": {
+        "BTC_trend": true,
+        "trend_15m": true,
+        "volume_15m": true,
+        "spread": true
+      }
     }
   ],
   "status": "OK; stvarni podaci, virtualne transakcije",
   "updated": "2026-10-24T21:28:43.938888+00:00",
   "value": 160.0,
   "decisions": [
-    {
-      "time": "2026-11-21T18:45:41+00:00",
-      "token": "牛来USDT",
-      "result": "SKIP",
-      "reason": "Podaci nedostupni: 'ascii' codec can't encode characters in position 26-27: ordinal not in range(128)"
-    },
-    {
-      "time": "2026-11-21T19:46:50+00:00",
-      "token": "YBUSDT",
-      "result": "REJECT",
-      "reason": "Premala dubina knjige naloga"
-    },
     {
       "time": "2026-11-21T19:46:52+00:00",
       "token": "PARTIUSDT",
@@ -1887,10 +1895,22 @@
       "token": "币安人生USDT",
       "result": "SKIP",
       "reason": "Podaci nedostupni: 'ascii' codec can't encode characters in position 26-29: ordinal not in range(128)"
+    },
+    {
+      "time": "2026-12-22T21:52:10+00:00",
+      "token": "ZECUSDT",
+      "result": "BUY",
+      "reason": "4/4 potvrde, provjerena dubina, virtualna kupnja"
+    },
+    {
+      "time": "2026-12-22T21:52:15+00:00",
+      "token": "MSTRBUSDT",
+      "result": "REJECT",
+      "reason": "Nema potvrde: volume_15m"
     }
   ],
-  "last_success": "2026-12-22T16:38:18+00:00",
+  "last_success": "2026-12-22T21:52:24+00:00",
   "screened_market_count": 801,
   "scanned_candidates": 25,
-  "estimated_eur": 146.7
+  "estimated_eur": 146.92
 }
