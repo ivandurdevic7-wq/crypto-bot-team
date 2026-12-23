@@ -1,57 +1,27 @@
 {
-  "cash_eur": 122.30599570430414,
+  "cash_eur": 122.10880768752301,
   "initial_eur": 160.0,
   "positions": {
-    "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07": {
-      "token": "IDOL",
-      "qty": 210.6680552167725,
-      "entry_usd": 0.02533578,
-      "peak_usd": 0.0257579251692002,
-      "last_usd": 0.0248397357523196,
-      "cost_eur": 5.0,
-      "opened": "2026-12-21T19:56:24+00:00"
-    },
     "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
       "token": "RIVER",
       "qty": 4.743773144851161,
       "entry_usd": 1.12336,
-      "peak_usd": 1.12336,
-      "last_usd": 1.12,
+      "peak_usd": 1.2366612826969,
+      "last_usd": 1.2366612826969,
       "cost_eur": 5.0,
       "opened": "2026-12-23T10:51:55+00:00"
+    },
+    "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db": {
+      "token": "AKE",
+      "qty": 14099.526606153911,
+      "entry_usd": 0.00037752919999999994,
+      "peak_usd": 0.00037752919999999994,
+      "last_usd": 0.0003764,
+      "cost_eur": 5.0,
+      "opened": "2026-12-23T18:11:40+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-09T21:28:23+00:00",
-      "side": "BUY",
-      "token": "ON",
-      "address": "0x0e4f6209ed984b21edea43ace6e09559ed051d48",
-      "eur": 5.0,
-      "reason": "MASTER: Gecko + DEX + GoPlus verified",
-      "votes": {
-        "Trend": false,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      }
-    },
-    {
-      "time": "2026-11-09T22:23:28+00:00",
-      "side": "SELL",
-      "token": "牛逼",
-      "address": "0x9665f094d862f4d5c221843e019b463d3c607777",
-      "eur": 5.0307,
-      "pnl_eur": 0.0307,
-      "reason": "TRAIL",
-      "price_source": "GeckoTerminal"
-    },
     {
       "time": "2026-11-09T22:23:29+00:00",
       "side": "BUY",
@@ -6011,21 +5981,39 @@
         "Risk guard": true,
         "Portfolio": true
       }
+    },
+    {
+      "time": "2026-12-23T18:11:39+00:00",
+      "side": "SELL",
+      "token": "IDOL",
+      "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+      "eur": 4.8028,
+      "pnl_eur": -0.1972,
+      "reason": "STOP",
+      "price_source": "GeckoTerminal"
+    },
+    {
+      "time": "2026-12-23T18:11:40+00:00",
+      "side": "BUY",
+      "token": "AKE",
+      "address": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
+      "eur": 5.0,
+      "reason": "MASTER: Gecko + DEX + GoPlus verified",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      }
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-24T06:22:11+00:00",
-      "token": "DNA",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-11-24T06:22:11+00:00",
-      "token": "CYS",
-      "decision": "SKIP",
-      "reason": "Signal/DEX verification insufficient"
-    },
     {
       "time": "2026-11-24T18:16:23+00:00",
       "token": "PIEVERSE",
@@ -7093,6 +7081,18 @@
       "token": "RIVER",
       "decision": "BUY",
       "reason": "Virtual trade; verification passed"
+    },
+    {
+      "time": "2026-12-23T18:11:39+00:00",
+      "token": "O",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2026-12-23T18:11:40+00:00",
+      "token": "AKE",
+      "decision": "BUY",
+      "reason": "Virtual trade; verification passed"
     }
   ],
   "daily": {
@@ -7275,31 +7275,31 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-23T10:51:49+00:00",
+  "last_attempt": "2026-12-23T18:11:34+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "PIEVERSE",
-      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "token": "O",
+      "address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
       "votes": {
-        "Trend": true,
+        "Trend": false,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
         "Volume": true,
-        "Liquidity": false,
+        "Liquidity": true,
         "New pools": false,
         "DEX cross-check": true,
-        "Risk guard": false,
+        "Risk guard": true,
         "Portfolio": true
       },
-      "score": 5,
-      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
+      "score": 6,
+      "dex_url": "https://dexscreener.com/bsc/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56"
     },
     {
-      "token": "AGT",
-      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "token": "AKE",
+      "address": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
       "votes": {
         "Trend": true,
         "Momentum": true,
@@ -7313,30 +7313,12 @@
         "Portfolio": true
       },
       "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
-    },
-    {
-      "token": "RIVER",
-      "address": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-      "votes": {
-        "Trend": true,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": true,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      },
-      "score": 8,
-      "dex_url": "https://dexscreener.com/bsc/0xb249b6e4ac29301f680963a45fac7d09779ef980"
+      "dex_url": "https://dexscreener.com/bsc/0x4d3bf29ba30f8bfe4624e7678709afa195689c5d"
     }
   ],
-  "screened_count": 35,
-  "candidate_count": 3,
-  "estimated_eur": 132.17,
+  "screened_count": 39,
+  "candidate_count": 5,
+  "estimated_eur": 132.57,
   "roles": [
     "Trend",
     "Momentum",
@@ -7350,5 +7332,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-23T10:51:55+00:00"
+  "last_success": "2026-12-23T18:11:40+00:00"
 }
