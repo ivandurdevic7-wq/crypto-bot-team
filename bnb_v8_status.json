@@ -1,5 +1,5 @@
 {
-  "cash_eur": 127.45285652208489,
+  "cash_eur": 122.45285652208489,
   "initial_eur": 160.0,
   "positions": {
     "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db": {
@@ -7,22 +7,21 @@
       "qty": 14099.526606153911,
       "entry_usd": 0.00037752919999999994,
       "peak_usd": 0.000378519871352673,
-      "last_usd": 0.000378519871352673,
+      "last_usd": 0.000376072295119995,
       "cost_eur": 5.0,
       "opened": "2026-12-23T18:11:40+00:00"
+    },
+    "0x69c98386f337109d5e3afc734a8c07c4251f6666": {
+      "token": "RATS",
+      "qty": 2973143873.701027,
+      "entry_usd": 1.7903549999999997e-09,
+      "peak_usd": 1.7903549999999997e-09,
+      "last_usd": 1.785e-09,
+      "cost_eur": 5.0,
+      "opened": "2026-12-24T03:41:14+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-09T23:19:55+00:00",
-      "side": "SELL",
-      "token": "AKE",
-      "address": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
-      "eur": 4.3691,
-      "pnl_eur": -0.6309,
-      "reason": "STOP",
-      "price_source": "GeckoTerminal"
-    },
     {
       "time": "2026-11-10T00:12:52+00:00",
       "side": "SELL",
@@ -5992,21 +5991,29 @@
       "pnl_eur": 0.344,
       "reason": "TRAIL",
       "price_source": "GeckoTerminal"
+    },
+    {
+      "time": "2026-12-24T03:41:14+00:00",
+      "side": "BUY",
+      "token": "RATS",
+      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "eur": 5.0,
+      "reason": "MASTER: Gecko + DEX + GoPlus verified",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      }
     }
   ],
   "decisions": [
-    {
-      "time": "2026-11-24T18:16:25+00:00",
-      "token": "ARIA",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
-      "time": "2026-11-24T18:16:26+00:00",
-      "token": "IDOL",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
     {
       "time": "2026-11-25T02:46:14+00:00",
       "token": "DNA",
@@ -7074,6 +7081,18 @@
       "token": "O",
       "decision": "SKIP",
       "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2026-12-24T03:41:13+00:00",
+      "token": "FIGHT",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2026-12-24T03:41:14+00:00",
+      "token": "RATS",
+      "decision": "BUY",
+      "reason": "Virtual trade; verification passed"
     }
   ],
   "daily": {
@@ -7253,18 +7272,39 @@
     },
     "2026-12-23": {
       "start_eur": 133.414
+    },
+    "2026-12-24": {
+      "start_eur": 132.4186
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-23T23:29:30+00:00",
+  "last_attempt": "2026-12-24T03:41:08+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "O",
-      "address": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
+      "token": "FIGHT",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
       "votes": {
         "Trend": false,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": false,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 3,
+      "dex_url": "https://dexscreener.com/bsc/0x1f58193be125953b5486996847f5ad4514cd2116"
+    },
+    {
+      "token": "RATS",
+      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "votes": {
+        "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
         "Breakout": false,
@@ -7275,13 +7315,13 @@
         "Risk guard": true,
         "Portfolio": true
       },
-      "score": 6,
-      "dex_url": "https://dexscreener.com/bsc/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56"
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461"
     }
   ],
-  "screened_count": 41,
-  "candidate_count": 1,
-  "estimated_eur": 132.45,
+  "screened_count": 32,
+  "candidate_count": 2,
+  "estimated_eur": 132.39,
   "roles": [
     "Trend",
     "Momentum",
@@ -7295,5 +7335,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-23T23:29:34+00:00"
+  "last_success": "2026-12-24T03:41:14+00:00"
 }
