@@ -7,7 +7,7 @@
       "qty": 14099.526606153911,
       "entry_usd": 0.00037752919999999994,
       "peak_usd": 0.000378519871352673,
-      "last_usd": 0.000376072295119995,
+      "last_usd": 0.000373586603553635,
       "cost_eur": 5.0,
       "opened": "2026-12-23T18:11:40+00:00"
     },
@@ -15,8 +15,8 @@
       "token": "RATS",
       "qty": 2973143873.701027,
       "entry_usd": 1.7903549999999997e-09,
-      "peak_usd": 1.7903549999999997e-09,
-      "last_usd": 1.785e-09,
+      "peak_usd": 1.85382505195499e-09,
+      "last_usd": 1.85382505195499e-09,
       "cost_eur": 5.0,
       "opened": "2026-12-24T03:41:14+00:00"
     }
@@ -6015,24 +6015,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-11-25T02:46:14+00:00",
-      "token": "DNA",
-      "decision": "SKIP",
-      "reason": "Signal/DEX verification insufficient"
-    },
-    {
-      "time": "2026-11-25T02:46:15+00:00",
-      "token": "AIOT",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
-      "time": "2026-11-25T02:46:15+00:00",
-      "token": "CYS",
-      "decision": "SKIP",
-      "reason": "Signal/DEX verification insufficient"
-    },
-    {
       "time": "2026-11-25T13:28:15+00:00",
       "token": "EVAA",
       "decision": "SKIP",
@@ -7093,6 +7075,24 @@
       "token": "RATS",
       "decision": "BUY",
       "reason": "Virtual trade; verification passed"
+    },
+    {
+      "time": "2026-12-24T11:55:46+00:00",
+      "token": "Q",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2026-12-24T11:55:47+00:00",
+      "token": "AGT",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: cannot_sell_all"
+    },
+    {
+      "time": "2026-12-24T11:55:47+00:00",
+      "token": "PIEVERSE",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
     }
   ],
   "daily": {
@@ -7278,31 +7278,13 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2026-12-24T03:41:08+00:00",
+  "last_attempt": "2026-12-24T11:55:42+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "FIGHT",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
-      "votes": {
-        "Trend": false,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": false,
-        "New pools": false,
-        "DEX cross-check": false,
-        "Risk guard": false,
-        "Portfolio": true
-      },
-      "score": 3,
-      "dex_url": "https://dexscreener.com/bsc/0x1f58193be125953b5486996847f5ad4514cd2116"
-    },
-    {
-      "token": "RATS",
-      "address": "0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "token": "Q",
+      "address": "0xc07e1300dc138601fa6b0b59f8d0fa477e690589",
       "votes": {
         "Trend": true,
         "Momentum": true,
@@ -7316,12 +7298,48 @@
         "Portfolio": true
       },
       "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461"
+      "dex_url": "https://dexscreener.com/bsc/0x8bafe0bdd3eb9ae0539f5b32e771c1a72a189b7f"
+    },
+    {
+      "token": "AGT",
+      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      },
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+    },
+    {
+      "token": "PIEVERSE",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 5,
+      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
     }
   ],
-  "screened_count": 32,
-  "candidate_count": 2,
-  "estimated_eur": 132.39,
+  "screened_count": 39,
+  "candidate_count": 7,
+  "estimated_eur": 132.55,
   "roles": [
     "Trend",
     "Momentum",
@@ -7335,5 +7353,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2026-12-24T03:41:14+00:00"
+  "last_success": "2026-12-24T11:55:47+00:00"
 }
