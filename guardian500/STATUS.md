@@ -1,6 +1,6 @@
 # Čuvar 500 — PAPER
 
-- updated_at: 2026-12-30T01:46:35.008271+00:00
+- updated_at: 2026-12-30T08:50:50.478111+00:00
 - status: OK
 - cash: 480.4452835678021
 - equity_eur: 480.4452835678021
@@ -10,18 +10,19 @@
 
 ## BNB Chain i Solana
 
-{'bsc': 1, 'solana': 20}
+{'bsc': 3, 'solana': 20}
 
 | Token / adresa | Mreža | Odluka | Razlog |
 |---|---|---|---|
 | 0x0efb5FD2402A0967B92551d6AF54De148504A115 | bsc | SKIP | liquidity below $30k |
+| 0xcA52000000000000000000eF92F585E033A67777 | bsc | SKIP | no matching DEX pool |
+| 0xEBE0F167B6bBAc37F68ab7B9930B30799F487777 | bsc | SKIP | liquidity below $30k |
 | AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u | solana | SKIP | insufficient recent buys/sells |
 | G8KhLpeBPRhM6tMroEVC72H4Fv23KtwYzU1LZK6YE4rR | solana | SKIP | insufficient recent buys/sells |
 | GJutE81tpeqYfwoQkDdCQFLW7vzVxwwu1MUcF4c5qs87 | solana | SKIP | insufficient recent buys/sells |
 | 2ZbaN9Dkj5HPyYUeij82PcZgHJYZ8747Ca69qdcvCh5C | solana | SKIP | insufficient recent buys/sells |
 | 5vJmAfBjsS6wEHcgQGNm69P3fbyPmUU1dVfE5j1rraVZ | solana | SKIP | insufficient recent buys/sells |
 | 5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv | solana | SKIP | insufficient recent buys/sells |
-| AvU2iYyDk3mwHkqaAqTahRXPniXvuJc5DmpBYRK97688 | solana | SKIP | volume below $20k/day |
 | CjcvM9Puv3qzcNvPq9m3XqAPRvAMeKSDZEw1sEonRbQH | solana | SKIP | volume below $20k/day |
 | CkH8iAKJhdAvLj9EijKdYwpbhrq6wjmFRZLSu5Rgsjrp | solana | SKIP | volume below $20k/day |
 | Cqnm4mkL5tAfBmKqqSwvg4zT2SQWBUuT3DGxhgg21FmM | solana | SKIP | volume below $20k/day |
@@ -35,6 +36,7 @@
 | SooEj828BSjtgTecBRkqBJ4oquc713yyFZqbCawawoN | solana | SKIP | volume below $20k/day |
 | 3eMs82ZbkAHUH7qAn1iRtdVKW2egWEwpc8CVXztAgjQo | solana | SKIP | volume below $20k/day |
 | 5Sqq3NWD98JkcirdDBKRxZFsoZ8f1qqpFp6DSZkoTsHd | solana | SKIP | volume below $20k/day |
+| 6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G | solana | SKIP | volume below $20k/day |
 
 DEX: model naknade najmanje 0,4%, slippage 1% i mrežni trošak 0,25 EUR po strani. Nije izvediva swap ponuda. Uzorak tokena, ne cijela mreža. Nedostajući podaci = SKIP.
 
