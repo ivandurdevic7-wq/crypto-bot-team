@@ -6,8 +6,8 @@
       "token": "$BANANA",
       "qty": 931.4518378292884,
       "entry_usd": 0.005664944,
-      "peak_usd": 0.005664944,
-      "last_usd": 0.005648,
+      "peak_usd": 0.00581071683896212,
+      "last_usd": 0.00581071683896212,
       "cost_eur": 5.0,
       "opened": "2027-01-01T03:12:37+00:00"
     }
@@ -6006,24 +6006,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-12-06T18:13:26+00:00",
-      "token": "FIGHT",
-      "decision": "SKIP",
-      "reason": "DEX Screener pair unavailable"
-    },
-    {
-      "time": "2026-12-06T18:13:26+00:00",
-      "token": "AGT",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: cannot_sell_all"
-    },
-    {
-      "time": "2026-12-06T18:13:27+00:00",
-      "token": "RIVER",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
       "time": "2026-12-07T00:37:22+00:00",
       "token": "RIVER",
       "decision": "BUY",
@@ -7084,6 +7066,24 @@
       "token": "$BANANA",
       "decision": "BUY",
       "reason": "Virtual trade; verification passed"
+    },
+    {
+      "time": "2027-01-01T11:49:12+00:00",
+      "token": "STAR",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
+    },
+    {
+      "time": "2027-01-01T11:49:12+00:00",
+      "token": "AGT",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: cannot_sell_all"
+    },
+    {
+      "time": "2027-01-01T11:49:13+00:00",
+      "token": "CLO",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
     }
   ],
   "daily": {
@@ -7293,17 +7293,17 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2027-01-01T03:12:32+00:00",
+  "last_attempt": "2027-01-01T11:49:08+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "ARK",
-      "address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+      "token": "STAR",
+      "address": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
       "votes": {
-        "Trend": true,
+        "Trend": false,
         "Momentum": true,
-        "Dip recovery": false,
+        "Dip recovery": true,
         "Breakout": false,
         "Volume": true,
         "Liquidity": true,
@@ -7313,11 +7313,29 @@
         "Portfolio": true
       },
       "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+      "dex_url": "https://dexscreener.com/bsc/0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af"
     },
     {
-      "token": "ACU",
-      "address": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+      "token": "AGT",
+      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": true,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      },
+      "score": 8,
+      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+    },
+    {
+      "token": "CLO",
+      "address": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
       "votes": {
         "Trend": false,
         "Momentum": true,
@@ -7331,30 +7349,12 @@
         "Portfolio": true
       },
       "score": 5,
-      "dex_url": "https://dexscreener.com/bsc/0xa6ec607fa2b05fde840009d3a1f70cda13cde982"
-    },
-    {
-      "token": "$BANANA",
-      "address": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
-      "votes": {
-        "Trend": true,
-        "Momentum": true,
-        "Dip recovery": false,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      },
-      "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d"
+      "dex_url": "https://dexscreener.com/bsc/0xea4d99d5fbbb904ee980c86ee2d376c36cfa0434"
     }
   ],
-  "screened_count": 46,
-  "candidate_count": 7,
-  "estimated_eur": 127.66,
+  "screened_count": 41,
+  "candidate_count": 5,
+  "estimated_eur": 127.8,
   "roles": [
     "Trend",
     "Momentum",
@@ -7368,5 +7368,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2027-01-01T03:12:37+00:00"
+  "last_success": "2027-01-01T11:49:13+00:00"
 }
