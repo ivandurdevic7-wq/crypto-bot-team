@@ -1,28 +1,27 @@
 {
-  "cash_eur": 122.68516098966515,
+  "cash_eur": 117.68516098966515,
   "initial_eur": 160.0,
   "positions": {
     "0x3d4f0513e8a29669b960f9dbca61861548a9a760": {
       "token": "$BANANA",
       "qty": 931.4518378292884,
       "entry_usd": 0.005664944,
-      "peak_usd": 0.00581071683896212,
-      "last_usd": 0.00581071683896212,
+      "peak_usd": 0.0058839229712133,
+      "last_usd": 0.0058839229712133,
       "cost_eur": 5.0,
       "opened": "2027-01-01T03:12:37+00:00"
+    },
+    "0x6ec90334d89dbdc89e08a133271be3d104128edb": {
+      "token": "WKC",
+      "qty": 63860645.54576136,
+      "entry_usd": 8.262714e-08,
+      "peak_usd": 8.262714e-08,
+      "last_usd": 8.238e-08,
+      "cost_eur": 5.0,
+      "opened": "2027-01-01T20:28:09+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-11T14:33:26+00:00",
-      "side": "SELL",
-      "token": "AGT",
-      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-      "eur": 4.2166,
-      "pnl_eur": -0.7834,
-      "reason": "STOP",
-      "price_source": "GeckoTerminal"
-    },
     {
       "time": "2026-11-11T14:33:26+00:00",
       "side": "SELL",
@@ -6002,21 +6001,29 @@
         "Risk guard": true,
         "Portfolio": true
       }
+    },
+    {
+      "time": "2027-01-01T20:28:09+00:00",
+      "side": "BUY",
+      "token": "WKC",
+      "address": "0x6ec90334d89dbdc89e08a133271be3d104128edb",
+      "eur": 5.0,
+      "reason": "MASTER: Gecko + DEX + GoPlus verified",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      }
     }
   ],
   "decisions": [
-    {
-      "time": "2026-12-07T00:37:22+00:00",
-      "token": "RIVER",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
-      "time": "2026-12-07T00:37:22+00:00",
-      "token": "UAI",
-      "decision": "SKIP",
-      "reason": "Signal/DEX verification insufficient"
-    },
     {
       "time": "2026-12-07T08:57:57+00:00",
       "token": "POWER",
@@ -7084,6 +7091,18 @@
       "token": "CLO",
       "decision": "SKIP",
       "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2027-01-01T20:28:09+00:00",
+      "token": "ARTX",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2027-01-01T20:28:09+00:00",
+      "token": "WKC",
+      "decision": "BUY",
+      "reason": "Virtual trade; verification passed"
     }
   ],
   "daily": {
@@ -7293,53 +7312,17 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2027-01-01T11:49:08+00:00",
+  "last_attempt": "2027-01-01T20:28:05+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "STAR",
-      "address": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
-      "votes": {
-        "Trend": false,
-        "Momentum": true,
-        "Dip recovery": true,
-        "Breakout": false,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      },
-      "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xb4db9fcda97fd7b02eaf1e8317e6ddb04bacc1af"
-    },
-    {
-      "token": "AGT",
-      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "token": "ARTX",
+      "address": "0x8105743e8a19c915a604d7d9e7aa3a060a4c2c32",
       "votes": {
         "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
-        "Breakout": true,
-        "Volume": true,
-        "Liquidity": true,
-        "New pools": false,
-        "DEX cross-check": true,
-        "Risk guard": true,
-        "Portfolio": true
-      },
-      "score": 8,
-      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
-    },
-    {
-      "token": "CLO",
-      "address": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
-      "votes": {
-        "Trend": false,
-        "Momentum": true,
-        "Dip recovery": true,
         "Breakout": false,
         "Volume": true,
         "Liquidity": false,
@@ -7349,12 +7332,30 @@
         "Portfolio": true
       },
       "score": 5,
-      "dex_url": "https://dexscreener.com/bsc/0xea4d99d5fbbb904ee980c86ee2d376c36cfa0434"
+      "dex_url": "https://dexscreener.com/bsc/0x78534d9991cf9ad2b9adf228e614fac69a1f7428"
+    },
+    {
+      "token": "WKC",
+      "address": "0x6ec90334d89dbdc89e08a133271be3d104128edb",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": true,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": true,
+        "Portfolio": true
+      },
+      "score": 7,
+      "dex_url": "https://dexscreener.com/bsc/0x933477eba23726ca95a957cb85dbb1957267ef85"
     }
   ],
-  "screened_count": 41,
-  "candidate_count": 5,
-  "estimated_eur": 127.8,
+  "screened_count": 43,
+  "candidate_count": 2,
+  "estimated_eur": 127.83,
   "roles": [
     "Trend",
     "Momentum",
@@ -7368,5 +7369,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2027-01-01T11:49:13+00:00"
+  "last_success": "2027-01-01T20:28:09+00:00"
 }
