@@ -5996,24 +5996,6 @@
   ],
   "decisions": [
     {
-      "time": "2026-12-08T08:33:50+00:00",
-      "token": "BLESS",
-      "decision": "SKIP",
-      "reason": "Security unknown/risk: is_honeypot"
-    },
-    {
-      "time": "2026-12-08T20:50:43+00:00",
-      "token": "FIGHT",
-      "decision": "SKIP",
-      "reason": "API error: Market API unavailable: The read operation timed out"
-    },
-    {
-      "time": "2026-12-08T20:50:44+00:00",
-      "token": "ALM",
-      "decision": "BUY",
-      "reason": "Virtual trade; verification passed"
-    },
-    {
       "time": "2026-12-09T06:06:58+00:00",
       "token": "RIVER",
       "decision": "BUY",
@@ -7074,6 +7056,24 @@
       "token": "AGT",
       "decision": "SKIP",
       "reason": "Security unknown/risk: cannot_sell_all"
+    },
+    {
+      "time": "2027-01-02T15:48:40+00:00",
+      "token": "PIEVERSE",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2027-01-02T15:48:40+00:00",
+      "token": "FIGHT",
+      "decision": "SKIP",
+      "reason": "Signal/DEX verification insufficient"
+    },
+    {
+      "time": "2027-01-02T15:48:40+00:00",
+      "token": "ARK",
+      "decision": "SKIP",
+      "reason": "Security unknown/risk: is_mintable"
     }
   ],
   "daily": {
@@ -7286,18 +7286,18 @@
     }
   },
   "status": "OK | BSC PancakeSwap | real quotes, PAPER ONLY",
-  "last_attempt": "2027-01-02T08:30:03+00:00",
+  "last_attempt": "2027-01-02T15:48:35+00:00",
   "market_pages_ok": 3,
   "market_api_errors": [],
   "reviewed": [
     {
-      "token": "FIGHT",
-      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "token": "PIEVERSE",
+      "address": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
       "votes": {
         "Trend": true,
         "Momentum": true,
         "Dip recovery": false,
-        "Breakout": true,
+        "Breakout": false,
         "Volume": true,
         "Liquidity": false,
         "New pools": false,
@@ -7305,12 +7305,30 @@
         "Risk guard": false,
         "Portfolio": true
       },
-      "score": 6,
+      "score": 5,
+      "dex_url": "https://dexscreener.com/bsc/0x20260736f45b9e21a4cb2ad916a1a85766ac9d20"
+    },
+    {
+      "token": "FIGHT",
+      "address": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+      "votes": {
+        "Trend": true,
+        "Momentum": true,
+        "Dip recovery": false,
+        "Breakout": false,
+        "Volume": true,
+        "Liquidity": false,
+        "New pools": false,
+        "DEX cross-check": true,
+        "Risk guard": false,
+        "Portfolio": true
+      },
+      "score": 5,
       "dex_url": "https://dexscreener.com/bsc/0x1f58193be125953b5486996847f5ad4514cd2116"
     },
     {
-      "token": "AGT",
-      "address": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+      "token": "ARK",
+      "address": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
       "votes": {
         "Trend": true,
         "Momentum": true,
@@ -7324,11 +7342,11 @@
         "Portfolio": true
       },
       "score": 7,
-      "dex_url": "https://dexscreener.com/bsc/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+      "dex_url": "https://dexscreener.com/bsc/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
     }
   ],
-  "screened_count": 46,
-  "candidate_count": 2,
+  "screened_count": 37,
+  "candidate_count": 3,
   "estimated_eur": 127.23,
   "roles": [
     "Trend",
@@ -7343,5 +7361,5 @@
     "Portfolio"
   ],
   "daily_halt": false,
-  "last_success": "2027-01-02T08:30:08+00:00"
+  "last_success": "2027-01-02T15:48:40+00:00"
 }
