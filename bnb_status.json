@@ -1,5 +1,5 @@
 {
-  "cash_eur": 106.94740014874475,
+  "cash_eur": 101.94740014874475,
   "initial_eur": 160.0,
   "positions": {
     "0x435d3b5ae24181a5a0423c7c22ccdb0e66967777": {
@@ -19,18 +19,18 @@
       "last_usd": 0.0101880127944359,
       "cost_eur": 5.0,
       "opened": "2026-12-25T10:29:04+00:00"
+    },
+    "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa": {
+      "token": "BTW",
+      "qty": 18.900759457801513,
+      "entry_usd": 0.27917515757929035,
+      "peak_usd": 0.27917515757929035,
+      "last_usd": 0.278340137167787,
+      "cost_eur": 5.0,
+      "opened": "2027-01-02T03:28:46+00:00"
     }
   },
   "trades": [
-    {
-      "time": "2026-11-17T23:00:31+00:00",
-      "side": "SELL",
-      "token": "IDOL",
-      "address": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-      "eur": 5.1612,
-      "pnl_eur": 0.1612,
-      "reason": "trailing stop"
-    },
     {
       "time": "2026-11-17T23:00:32+00:00",
       "side": "BUY",
@@ -2574,39 +2574,17 @@
       "eur": 4.8161,
       "pnl_eur": -0.1839,
       "reason": "stop loss"
+    },
+    {
+      "time": "2027-01-02T03:28:46+00:00",
+      "side": "BUY",
+      "token": "BTW",
+      "address": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
+      "eur": 5.0,
+      "reason": "MASTER odobrio, osnovni filtri prošli"
     }
   ],
   "decisions": [
-    {
-      "time": "2026-12-24T10:19:03+00:00",
-      "token": "ON",
-      "decision": "BUY",
-      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
-    },
-    {
-      "time": "2026-12-24T17:42:53+00:00",
-      "token": "ALM",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-12-24T17:42:53+00:00",
-      "token": "VELO",
-      "decision": "WAIT",
-      "reason": "Nema nove cijene; izlaz nije simuliran"
-    },
-    {
-      "time": "2026-12-24T17:42:53+00:00",
-      "token": "SKYAI",
-      "decision": "BUY",
-      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
-    },
-    {
-      "time": "2026-12-24T17:42:54+00:00",
-      "token": "DBT",
-      "decision": "SKIP",
-      "reason": "Rizična ili nepoznata provjera: cannot_sell_all"
-    },
     {
       "time": "2026-12-24T17:42:54+00:00",
       "token": "ZEC",
@@ -3476,13 +3454,43 @@
       "token": "CAP",
       "decision": "SKIP",
       "reason": "Honeypot nije isključen"
+    },
+    {
+      "time": "2027-01-02T03:28:45+00:00",
+      "token": "ALM",
+      "decision": "WAIT",
+      "reason": "Nema nove cijene; izlaz nije simuliran"
+    },
+    {
+      "time": "2027-01-02T03:28:45+00:00",
+      "token": "4",
+      "decision": "WAIT",
+      "reason": "Nema nove cijene; izlaz nije simuliran"
+    },
+    {
+      "time": "2027-01-02T03:28:45+00:00",
+      "token": "ARTX",
+      "decision": "SKIP",
+      "reason": "Honeypot nije isključen"
+    },
+    {
+      "time": "2027-01-02T03:28:45+00:00",
+      "token": "STAR",
+      "decision": "SKIP",
+      "reason": "Rizična ili nepoznata provjera: is_mintable"
+    },
+    {
+      "time": "2027-01-02T03:28:46+00:00",
+      "token": "BTW",
+      "decision": "BUY",
+      "reason": "PancakeSwap + likvidnost + volumen + GoPlus"
     }
   ],
-  "last_success": "2027-01-01T22:44:36+00:00",
-  "last_attempt": "2027-01-01T22:44:33+00:00",
+  "last_success": "2027-01-02T03:28:46+00:00",
+  "last_attempt": "2027-01-02T03:28:43+00:00",
   "screened_count": 52,
-  "eligible_count": 2,
-  "estimated_eur": 117.07,
+  "eligible_count": 5,
+  "estimated_eur": 117.04,
   "market_source": "GeckoTerminal BSC PancakeSwap pools",
   "security_source": "GoPlus (reject on missing/uncertain)",
   "bot_names": [
